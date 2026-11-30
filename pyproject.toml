@@ -2,7 +2,7 @@
 name = "stayfree-xl"
 version = "0.1.0"
 description = "Voice-first OPD prescription assistant"
-requires-python = "==3.12.*"
+requires-python = ">=3.12,<3.13"
 # Kept in sync with requirements.txt (Vercel may install from either).
 dependencies = [
     "fastapi==0.115.6",

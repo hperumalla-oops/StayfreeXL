@@ -7,3 +7,6 @@ scripts
 db/supabase
 **/__pycache__
 .pytest_cache
+.claude
+.impeccable
+frontend/node_modules
