@@ -1,43 +1,18 @@
-// {
-//   "$schema": "https://openapi.vercel.sh/vercel.json",
-//   "buildCommand": "cd frontend && npm ci --no-audit --no-fund && npm run build",
-//   "functions": {
-//     "app/main.py": {
-//       "maxDuration": 60,
-//       "memory": 2048,
-//       "excludeFiles": "{tests/**,services/**,db/supabase/**,scripts/**,.venv/**,.data/**,**/__pycache__/**,frontend/**}"
-//     }
-//   },
-//   "crons": [
-//     { "path": "/internal/jobs/run", "schedule": "*/5 * * * *" },
-//     { "path": "/internal/cron/retention", "schedule": "0 3 * * *" }
-//   ]
-// }
-
 
 
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "services": {
-    "app": {
-      "root": ".",
-      "framework": "fastapi"
-    },
-    "frontend": {
-      "root": "frontend",
-      "framework": "vite"
-    },
-    "indic-asr": {
-      "root": "services/indic-asr",
-      "framework": "fastapi"
+  "buildCommand": "cd frontend && npm ci --no-audit --no-fund && npm run build",
+  "functions": {
+    "app/main.py": {
+      "maxDuration": 60,
+      "memory": 2048,
+      "excludeFiles": "{tests/**,services/**,db/supabase/**,scripts/**,.venv/**,.data/**,**/__pycache__/**,frontend/**}"
     }
   },
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": {
-        "service": "app"
-      }
-    }
+  "crons": [
+    { "path": "/internal/jobs/run", "schedule": "0 4 * * *" },
+    { "path": "/internal/cron/retention", "schedule": "0 3 * * *" }
   ]
 }
+
