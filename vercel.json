@@ -6,14 +6,23 @@
     "api/index.py": {
       "maxDuration": 60,
       "memory": 2048,
-      "excludeFiles": "{tests/**,services/**,db/supabase/**,scripts/**,web/**,frontend/**,.venv/**,.data/**,**/__pycache__/**}"
+      "excludeFiles": "{tests/**,services/**,db/supabase/**,scripts/**,web/**,frontend/**,.venv/**,.data/**,**/__pycache__/**,**/*.pyi,**/numpy/**/tests/**,**/numpy/f2py/**,**/numpy/_core/include/**,**/numpy/_pyinstaller/**,**/onnxruntime/tools/**,**/onnxruntime/transformers/**,**/onnxruntime/quantization/**,**/sympy/**,**/mpmath/**,**/greenlet/tests/**,**/certifi/tests/**}"
     }
   },
   "rewrites": [
-    { "source": "/(.*)", "destination": "/api/index" }
+    {
+      "source": "/(.*)",
+      "destination": "/api/index"
+    }
   ],
   "crons": [
-    { "path": "/internal/jobs/run", "schedule": "0 4 * * *" },
-    { "path": "/internal/cron/retention", "schedule": "0 3 * * *" }
+    {
+      "path": "/internal/jobs/run",
+      "schedule": "0 4 * * *"
+    },
+    {
+      "path": "/internal/cron/retention",
+      "schedule": "0 3 * * *"
+    }
   ]
 }
