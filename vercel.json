@@ -1,7 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "cd frontend && npm ci --no-audit --no-fund",
-  "buildCommand": "cd frontend && npm run build",
+  "buildCommand": "cd frontend && npm ci --no-audit --no-fund && npm run build",
   "outputDirectory": "web/dist",
   "functions": {
     "api/index.py": {
