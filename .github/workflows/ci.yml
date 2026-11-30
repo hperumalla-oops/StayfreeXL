@@ -1,0 +1,37 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: { POSTGRES_USER: stayfree, POSTGRES_PASSWORD: stayfree, POSTGRES_DB: stayfree_test }
+        ports: ["55432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U stayfree" --health-interval 2s --health-timeout 3s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -q
+  function-size:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install Vercel function deps into a clean folder and check size (< 400 MB)
+        run: |
+          pip install --target /tmp/fn -r requirements.txt
+          SIZE=$(du -sm /tmp/fn | cut -f1)
+          APP=$(du -sm --exclude=.git --exclude=tests --exclude=services . | cut -f1)
+          echo "dependencies: ${SIZE} MB, project files: ${APP} MB"
+          if grep -Eiq '^(torch|torchaudio|transformers|speechbrain|nemo)' requirements.txt; then echo "heavy dependency in requirements.txt"; exit 1; fi
+          [ $((SIZE + APP)) -lt 400 ] || { echo "function bundle too large"; exit 1; }
+  submission:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/check_submission.sh

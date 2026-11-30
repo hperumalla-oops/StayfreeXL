@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ app_name }} – Prescription {{ c.token or '' }}</title>
+<style>
+@font-face { font-family: "Noto Sans"; src: url("/static/fonts/NotoSans.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "Noto Sans Kannada"; src: url("/static/fonts/NotoSansKannada.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "Noto Sans Telugu"; src: url("/static/fonts/NotoSansTelugu.ttf") format("truetype"); font-weight: 100 900; }
+@page { size: A4; margin: 14mm; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans", "Noto Sans Kannada", "Noto Sans Telugu", sans-serif; color: #111; margin: 0; background: #fff; font-size: 12.5px; }
+.page { position: relative; min-height: 265mm; padding: 4mm 2mm; }
+.page + .page { page-break-before: always; break-before: page; }
+.patient { font-family: "Noto Sans Kannada", "Noto Sans Telugu", "Noto Sans", sans-serif; font-size: 15px; }
+header { display: flex; justify-content: space-between; border-bottom: 2px solid #111; padding-bottom: 6px; margin-bottom: 8px; }
+header h1 { font-size: 17px; margin: 0; }
+header .sub { color: #444; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 16px; margin: 6px 0 10px; }
+table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; }
+th, td { border: 1px solid #999; padding: 4px 6px; text-align: left; vertical-align: top; }
+th { background: #eee; }
+h2 { font-size: 14px; margin: 12px 0 4px; }
+.sig { margin-top: 36px; display: flex; justify-content: space-between; align-items: flex-end; }
+.sig .line { border-top: 1px solid #111; width: 60mm; text-align: center; padding-top: 3px; }
+.small { font-size: 10.5px; color: #444; }
+.watermark { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.watermark span { transform: rotate(-30deg); font-size: 44px; font-weight: 800; color: rgba(200, 0, 0, .16); border: 6px solid rgba(200,0,0,.16); padding: 8px 18px; text-align: center; }
+.med { border: 1.5px solid #333; border-radius: 6px; padding: 8px; margin: 8px 0; page-break-inside: avoid; }
+.med .name { font-family: "Noto Sans", sans-serif; font-size: 18px; font-weight: 700; }
+.med .translit { font-size: 16px; margin-left: 8px; }
+.dose { display: flex; gap: 8px; margin: 6px 0; align-items: center; flex-wrap: wrap; }
+.slot { width: 58px; border: 1.5px solid #333; border-radius: 6px; text-align: center; padding: 3px 0; }
+.slot.off { opacity: .35; }
+.slot .n { font-size: 22px; font-weight: 800; font-family: "Noto Sans", sans-serif; }
+.food { display: flex; align-items: center; gap: 2px; border: 1.5px solid #333; border-radius: 6px; padding: 4px 6px; }
+.days { font-size: 20px; font-weight: 800; border: 1.5px solid #333; border-radius: 6px; padding: 2px 8px; font-family: "Noto Sans", sans-serif; }
+.qr svg { width: 34mm; height: 34mm; }
+.preview-bar { background: #fff3cd; border: 1px solid #e0c060; padding: 6px; margin-bottom: 6px; font-family: sans-serif; }
+@media print { .preview-bar { display: none; } }
+</style>
+</head>
+<body>
+{% macro icon(name) -%}
+{%- if name == 'morning' -%}<svg width="30" height="22" viewBox="0 0 30 22"><path d="M3 18h24" stroke="#111" stroke-width="2"/><path d="M8 18a7 7 0 0 1 14 0" fill="#f4b400" stroke="#111" stroke-width="1.5"/><path d="M15 3v4M6 8l3 3M24 8l-3 3" stroke="#111" stroke-width="1.6"/></svg>
+{%- elif name == 'afternoon' -%}<svg width="30" height="22" viewBox="0 0 30 22"><circle cx="15" cy="11" r="6" fill="#f4b400" stroke="#111" stroke-width="1.5"/><path d="M15 1v3M15 18v3M4 11h3M23 11h3M7 3l2 2M23 3l-2 2M7 19l2-2M23 19l-2-2" stroke="#111" stroke-width="1.5"/></svg>
+{%- elif name == 'evening' -%}<svg width="30" height="22" viewBox="0 0 30 22"><path d="M3 15h24" stroke="#111" stroke-width="2"/><path d="M9 15a6 6 0 0 1 12 0" fill="#f08a24" stroke="#111" stroke-width="1.5"/><path d="M12 19l3 2 3-2" stroke="#111" stroke-width="1.6" fill="none"/></svg>
+{%- elif name == 'night' -%}<svg width="30" height="22" viewBox="0 0 30 22"><path d="M19 3a8 8 0 1 0 6 13A7 7 0 0 1 19 3z" fill="#5c6bc0" stroke="#111" stroke-width="1.5"/><circle cx="7" cy="5" r="1" fill="#111"/><circle cx="11" cy="9" r=".8" fill="#111"/></svg>
+{%- elif name == 'pill' -%}<svg width="24" height="16" viewBox="0 0 24 16"><rect x="1" y="3" width="22" height="10" rx="5" fill="#fff" stroke="#111" stroke-width="1.5"/><path d="M12 3v10" stroke="#111" stroke-width="1.5"/><rect x="1.8" y="3.8" width="10" height="8.4" rx="4.2" fill="#e57373"/></svg>
+{%- elif name == 'plate' -%}<svg width="26" height="20" viewBox="0 0 26 20"><ellipse cx="13" cy="12" rx="10" ry="6" fill="#fff" stroke="#111" stroke-width="1.5"/><ellipse cx="13" cy="12" rx="5" ry="3" fill="#ffe0b2" stroke="#111"/><path d="M2 2v6M4 2v6M6 2v6M4 8v10" stroke="#111" stroke-width="1"/></svg>
+{%- elif name == 'arrow' -%}<svg width="16" height="12" viewBox="0 0 16 12"><path d="M1 6h12M9 2l4 4-4 4" stroke="#111" stroke-width="2" fill="none"/></svg>
+{%- endif -%}
+{%- endmacro %}
+{% macro food_icon(food) -%}
+{%- if food == 'before' -%}<span class="food">{{ icon('pill') }}{{ icon('arrow') }}{{ icon('plate') }}</span>
+{%- elif food == 'after' -%}<span class="food">{{ icon('plate') }}{{ icon('arrow') }}{{ icon('pill') }}</span>
+{%- elif food == 'with' -%}<span class="food">{{ icon('pill') }}+{{ icon('plate') }}</span>
+{%- endif -%}
+{%- endmacro %}
+{% macro head() %}
+<header>
+  <div>
+    <h1>{{ doctor.hospital or 'Government Hospital' }}</h1>
+    <div class="sub">{{ doctor.department or 'OPD' }}</div>
+  </div>
+  <div style="text-align:right">
+    <div><b>{{ doctor.name or 'Doctor' }}</b></div>
+    <div class="sub">Reg. No. {{ doctor.registration_number or '—' }}</div>
+    <div class="sub">{{ date }}</div>
+  </div>
+</header>
+<div class="grid2">
+  <div><b>Token:</b> {{ c.token or '—' }}</div>
+  <div><b>Patient:</b> {{ c.patient_name or '—' }}</div>
+  <div><b>Age / Sex:</b> {{ c.patient_age or '—' }} / {{ (c.patient_sex or '—')|capitalize }}</div>
+  <div><b>Date:</b> {{ date }}</div>
+</div>
+{% endmacro %}
+
+{% if preview %}<div class="preview-bar">Preview{% if row.status != 'approved' %} — NOT APPROVED, do not print{% endif %}. Version {{ row.version }}.</div>{% endif %}
+
+<!-- ===================== Page 1: doctor copy ===================== -->
+<section class="page">
+  {% if row.status != 'approved' %}<div class="watermark"><span>NOT APPROVED</span></div>{% endif %}
+  {{ head() }}
+  {% set v = rx.vitals %}
+  {% if not v.is_empty() %}
+  <div><b>Vitals:</b>
+    {% if v.bp_systolic %}BP {{ v.bp_systolic }}/{{ v.bp_diastolic }} mmHg; {% endif %}
+    {% if v.pulse %}Pulse {{ v.pulse }}/min; {% endif %}
+    {% if v.temp %}Temp {{ v.temp }}; {% endif %}
+    {% if v.spo2 %}SpO2 {{ v.spo2 }}%; {% endif %}
+    {% if v.weight %}Weight {{ v.weight }} kg{% endif %}
+  </div>
+  {% endif %}
+  {% if rx.diagnosis %}<div><b>Diagnosis:</b> {{ rx.diagnosis }}</div>{% endif %}
+  <h2>Rx</h2>
+  <table>
+    <tr><th>#</th><th>Medicine</th><th>Strength</th><th>Dose</th><th>Schedule (M-A-E-N)</th><th>Food</th><th>Days</th></tr>
+    {% for item in meds %}{% set m = item.m %}
+    <tr>
+      <td>{{ loop.index }}</td>
+      <td><b>{{ m.name_as_spoken }}</b>{% if item.generic %}<div class="small">{{ item.generic }}</div>{% endif %}</td>
+      <td>{{ m.strength or '—' }}</td>
+      <td>{{ m.dose_quantity }}{% if m.form %} {{ m.form }}{% endif %}</td>
+      <td>{% if m.as_needed %}SOS{% if m.max_per_day %} (max {{ m.max_per_day }}/day){% endif %}{% else %}{{ m.schedule.as_text() }}{% endif %}</td>
+      <td>{{ item.food }}</td>
+      <td>{{ m.duration_days or '—' }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% if advice_en %}
+  <h2>Advice</h2>
+  <ul>{% for a in advice_en %}<li>{{ a.text }}{% if not a.key %} <span class="small">({{ 'printed in English' if a.mode == 'english' else 'not on patient copy' }})</span>{% endif %}</li>{% endfor %}</ul>
+  {% endif %}
+  {% if follow_up_date %}<div><b>Follow-up:</b> {{ follow_up_date }}</div>{% endif %}
+  <div class="sig">
+    <div class="small">
+      {% if row.status == 'approved' %}Digitally approved by {{ doctor.name or 'Doctor' }} at {{ approved_at }} (ref: {{ ref }}){% else %}Draft version {{ row.version }} (ref: {{ ref }}){% endif %}
+    </div>
+    <div class="line">Signature</div>
+  </div>
+</section>
+
+<!-- ===================== Page 2: patient copy ===================== -->
+<section class="page patient" lang="{{ lang }}">
+  {% if draft %}<div class="watermark"><span>DRAFT – translation<br>not yet verified</span></div>{% elif row.status != 'approved' %}<div class="watermark"><span>NOT APPROVED</span></div>{% endif %}
+  {{ head() }}
+  <div class="small">{{ language_name }}</div>
+  {% if render %}
+    {% if render.medicines %}<h2>{{ render.headings.medicines }}</h2>{% endif %}
+    {% for med in render.medicines %}
+    <div class="med">
+      <div><span class="name">{{ med.name }}</span>{% if med.transliteration %}<span class="translit">{{ med.transliteration }}</span>{% endif %}</div>
+      <div class="dose">
+        {% set names = ['morning','afternoon','evening','night'] %}
+        {% for n in med.grid %}
+          <div class="slot {% if not n %}off{% endif %}">{{ icon(names[loop.index0]) }}<div class="n">{% if n %}{{ med.dose_quantity }}{% else %}0{% endif %}</div></div>
+        {% endfor %}
+        {{ food_icon(med.food) }}
+        {% if med.duration_days %}<span class="days">{{ med.duration_days }} ⟳</span>{% endif %}
+        {% if med.as_needed %}<span class="days">SOS{% if med.max_per_day %} ≤{{ med.max_per_day }}{% endif %}</span>{% endif %}
+      </div>
+      <div>{{ med.text }}</div>
+    </div>
+    {% endfor %}
+    {% if render.advice %}
+    <h2>{{ render.headings.advice }}</h2>
+    <ul>{% for a in render.advice %}<li>{{ a.text }}{% if a.english %} <span class="small">(English)</span>{% endif %}</li>{% endfor %}</ul>
+    {% endif %}
+    {% if render.follow_up %}
+    <h2>{{ render.headings.follow_up }}</h2>
+    <div style="font-size:18px"><b>{{ render.follow_up.date }}</b> — {{ render.follow_up.text }}</div>
+    {% endif %}
+  {% else %}
+    <p>Patient copy could not be rendered: see the flags on the review screen.</p>
+  {% endif %}
+  <div class="sig">
+    <div class="qr">{% if qr %}{{ qr }}<div class="small">▶ audio</div>{% endif %}</div>
+    <div class="small">ref: {{ ref }}</div>
+  </div>
+</section>
+</body>
+</html>

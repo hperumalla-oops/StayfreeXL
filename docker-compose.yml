@@ -1,0 +1,74 @@
+# One command: `docker compose up` (no .env and no keys needed). Open http://localhost:3000
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: stayfree
+      POSTGRES_PASSWORD: stayfree
+      POSTGRES_DB: stayfree
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U stayfree -d stayfree"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  api:
+    build: .
+    ports:
+      - "3000:3000"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - appdata:/data
+    environment:
+      APP_NAME: ${APP_NAME:-Stayfree XL}
+      PORT: "3000"
+      APP_SECRET: ${APP_SECRET:-}
+      DATABASE_URL: ${DATABASE_URL:-postgresql://stayfree:stayfree@db:5432/stayfree}
+      FALLBACK_DATABASE_URL: postgresql://stayfree:stayfree@db:5432/stayfree
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      SUPABASE_ANON_KEY: ${SUPABASE_ANON_KEY:-}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY:-}
+      SUPABASE_JWT_SECRET: ${SUPABASE_JWT_SECRET:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_STT_MODEL: ${OPENAI_STT_MODEL:-gpt-4o-transcribe}
+      OPENAI_STT_DETECT_MODEL: ${OPENAI_STT_DETECT_MODEL:-whisper-1}
+      OPENAI_LLM_MODEL: ${OPENAI_LLM_MODEL:-}
+      TTS_PROVIDER: ${TTS_PROVIDER:-openai}
+      OPENAI_TTS_MODEL: ${OPENAI_TTS_MODEL:-gpt-4o-mini-tts}
+      OPENAI_TTS_VOICE: ${OPENAI_TTS_VOICE:-coral}
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      SARVAM_TTS_MODEL: ${SARVAM_TTS_MODEL:-bulbul:v3}
+      STT_PROVIDER: ${STT_PROVIDER:-openai}
+      PATIENT_STT_PROVIDER: ${PATIENT_STT_PROVIDER:-}
+      INDIC_ASR_URL: ${INDIC_ASR_URL:-}
+      INDIC_ASR_TOKEN: ${INDIC_ASR_TOKEN:-}
+      PROVIDER_MODE: ${PROVIDER_MODE:-auto}
+      DEPLOY_TARGET: docker
+      RUN_MIGRATIONS_ON_STARTUP: ${RUN_MIGRATIONS_ON_STARTUP:-true}
+      RUN_JOB_LOOP: ${RUN_JOB_LOOP:-true}
+      CRON_SECRET: ${CRON_SECRET:-}
+      LOCAL_STORAGE_DIR: /data
+      SPEAKER_MODEL_PATH: ${SPEAKER_MODEL_PATH:-models/speaker.onnx}
+      SPEAKER_DOCTOR_THRESHOLD: ${SPEAKER_DOCTOR_THRESHOLD:-0.55}
+      SPEAKER_PATIENT_THRESHOLD: ${SPEAKER_PATIENT_THRESHOLD:-0.35}
+      AUDIO_RETENTION_DAYS: ${AUDIO_RETENTION_DAYS:-30}
+      ADMIN_EMAILS: ${ADMIN_EMAILS:-}
+
+  # Optional self-hosted IndicConformer ASR (gated model: needs HF_TOKEN).
+  # Start with: docker compose --profile indic up
+  indic-asr:
+    profiles: ["indic"]
+    build: ./services/indic-asr
+    environment:
+      HF_TOKEN: ${HF_TOKEN:-}
+      INDIC_ASR_TOKEN: ${INDIC_ASR_TOKEN:-}
+    ports:
+      - "8001:8001"
+
+volumes:
+  pgdata:
+  appdata:

@@ -1,0 +1,18 @@
+{
+  "title": "Demo consult: hypertension + diabetes, Kannada-speaking patient",
+  "turns": [
+    {"speaker": "doctor", "language": "en", "text": "Token 42, Ramesh Kumar, 50, male."},
+    {"speaker": "patient", "language": "kn", "text": "ನಮಸ್ಕಾರ ಡಾಕ್ಟರ್, ನನಗೆ ಎರಡು ವಾರದಿಂದ ತಲೆನೋವು ಇದೆ."},
+    {"speaker": "patient", "language": "kn", "text": "ರಾತ್ರಿ ನಿದ್ದೆ ಸರಿಯಾಗಿ ಬರುತ್ತಿಲ್ಲ, ಸ್ವಲ್ಪ ತಲೆ ಸುತ್ತು ಕೂಡ ಇದೆ."},
+    {"speaker": "doctor", "language": "kn", "text": "ಸಕ್ಕರೆ ಕಾಯಿಲೆ ಇದೆಯಾ? ಯಾವ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದ್ದೀರಾ?"},
+    {"speaker": "patient", "language": "kn", "text": "ಹೌದು, ಸಕ್ಕರೆ ಇದೆ. ಈಗ ಯಾವ ಮಾತ್ರೆಯನ್ನೂ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿಲ್ಲ."},
+    {"speaker": "doctor", "language": "kn", "text": "ಸರಿ, ಊಟದಲ್ಲಿ ಉಪ್ಪು ಜಾಸ್ತಿ ತಿನ್ನುತ್ತೀರಾ?"},
+    {"speaker": "patient", "language": "kn", "text": "ಹೌದು ಡಾಕ್ಟರ್, ಉಪ್ಪಿನಕಾಯಿ ತುಂಬಾ ಇಷ್ಟ."},
+    {"speaker": "doctor", "language": "en", "text": "Saathi, prescription."},
+    {"speaker": "doctor", "language": "en", "text": "BP 140 by 90. Diagnosis hypertension with type 2 diabetes."},
+    {"speaker": "doctor", "language": "en", "text": "Start Amlo 5 OD after breakfast, Metformin 500 BD after food for 30 days."},
+    {"speaker": "doctor", "language": "en", "text": "Dolo 650 SOS for headache, max 3 a day."},
+    {"speaker": "doctor", "language": "en", "text": "Avoid salt, walk daily. Review after two weeks."},
+    {"speaker": "doctor", "language": "en", "text": "Saathi, done."}
+  ]
+}

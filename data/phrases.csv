@@ -1,0 +1,85 @@
+key,language,category,slots,english_canonical,text,status
+section.medicines,kn,section,,Your medicines,ನಿಮ್ಮ ಔಷಧಿಗಳು,draft
+section.medicines,te,section,,Your medicines,మీ మందులు,draft
+section.advice,kn,section,,Advice,ಸಲಹೆಗಳು,draft
+section.advice,te,section,,Advice,సలహాలు,draft
+section.followup,kn,section,,Next visit,ಮುಂದಿನ ಭೇಟಿ,draft
+section.followup,te,section,,Next visit,తదుపరి సందర్శన,draft
+timing.morning,kn,timing,,Morning,ಬೆಳಿಗ್ಗೆ,draft
+timing.morning,te,timing,,Morning,ఉదయం,draft
+timing.afternoon,kn,timing,,Afternoon,ಮಧ್ಯಾಹ್ನ,draft
+timing.afternoon,te,timing,,Afternoon,మధ్యాహ్నం,draft
+timing.evening,kn,timing,,Evening,ಸಂಜೆ,draft
+timing.evening,te,timing,,Evening,సాయంత్రం,draft
+timing.night,kn,timing,,Night,ರಾತ್ರಿ,draft
+timing.night,te,timing,,Night,రాత్రి,draft
+dose.quantity,kn,dose,n,Each time: {n},ಪ್ರತಿ ಬಾರಿ {n},draft
+dose.quantity,te,dose,n,Each time: {n},ప్రతిసారి {n},draft
+food.before,kn,food,,Before food,ಊಟದ ಮೊದಲು,draft
+food.before,te,food,,Before food,భోజనానికి ముందు,draft
+food.after,kn,food,,After food,ಊಟದ ನಂತರ,draft
+food.after,te,food,,After food,భోజనం తర్వాత,draft
+food.with,kn,food,,With food,ಊಟದ ಜೊತೆ,draft
+food.with,te,food,,With food,భోజనంతో పాటు,draft
+duration.days,kn,duration,n,For {n} days,{n} ದಿನಗಳ ಕಾಲ,draft
+duration.days,te,duration,n,For {n} days,{n} రోజుల పాటు,draft
+as_needed.plain,kn,as_needed,,Only when needed,ಅಗತ್ಯವಿದ್ದಾಗ ಮಾತ್ರ,draft
+as_needed.plain,te,as_needed,,Only when needed,అవసరమైనప్పుడు మాత్రమే,draft
+as_needed.max,kn,as_needed,n,"Only when needed, at most {n} times a day","ಅಗತ್ಯವಿದ್ದಾಗ ಮಾತ್ರ, ದಿನಕ್ಕೆ ಗರಿಷ್ಠ {n} ಬಾರಿ",draft
+as_needed.max,te,as_needed,n,"Only when needed, at most {n} times a day","అవసరమైనప్పుడు మాత్రమే, రోజుకు గరిష్టంగా {n} సార్లు",draft
+followup.date,kn,followup,date,Come back on {date},{date} ರಂದು ಮತ್ತೆ ಬನ್ನಿ,draft
+followup.date,te,followup,date,Come back on {date},{date} న మళ్ళీ రండి,draft
+advice.avoid_salt,kn,advice,,Eat less salt,ಉಪ್ಪು ಕಡಿಮೆ ತಿನ್ನಿ,draft
+advice.avoid_salt,te,advice,,Eat less salt,ఉప్పు తక్కువగా తినండి,draft
+advice.walk_daily,kn,advice,,Walk every day,ಪ್ರತಿದಿನ ನಡೆಯಿರಿ,draft
+advice.walk_daily,te,advice,,Walk every day,ప్రతిరోజూ నడవండి,draft
+advice.drink_water,kn,advice,,Drink more water,ಹೆಚ್ಚು ನೀರು ಕುಡಿಯಿರಿ,draft
+advice.drink_water,te,advice,,Drink more water,ఎక్కువ నీళ్ళు తాగండి,draft
+advice.take_rest,kn,advice,,Take rest,ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಳ್ಳಿ,draft
+advice.take_rest,te,advice,,Take rest,విశ్రాంతి తీసుకోండి,draft
+advice.avoid_oily,kn,advice,,Avoid oily food,ಎಣ್ಣೆ ಪದಾರ್ಥಗಳನ್ನು ತಿನ್ನಬೇಡಿ,draft
+advice.avoid_oily,te,advice,,Avoid oily food,నూనె పదార్థాలు తినకండి,draft
+advice.complete_course,kn,advice,,Complete the full course of medicines,ಔಷಧಿಯ ಪೂರ್ಣ ಕೋರ್ಸ್ ಮುಗಿಸಿ,draft
+advice.complete_course,te,advice,,Complete the full course of medicines,మందుల కోర్సు పూర్తిగా వాడండి,draft
+advice.avoid_sugar,kn,advice,,Avoid sugar and sweets,ಸಕ್ಕರೆ ಮತ್ತು ಸಿಹಿ ತಿನ್ನಬೇಡಿ,draft
+advice.avoid_sugar,te,advice,,Avoid sugar and sweets,"చక్కెర, తీపి పదార్థాలు తినకండి",draft
+advice.no_smoking,kn,advice,,Stop smoking,ಧೂಮಪಾನ ನಿಲ್ಲಿಸಿ,draft
+advice.no_smoking,te,advice,,Stop smoking,పొగ తాగడం మానేయండి,draft
+advice.no_alcohol,kn,advice,,Do not drink alcohol,ಮದ್ಯ ಸೇವಿಸಬೇಡಿ,draft
+advice.no_alcohol,te,advice,,Do not drink alcohol,మద్యం తాగకండి,draft
+advice.eat_fruits_veg,kn,advice,,Eat fruits and vegetables,ಹಣ್ಣು ಮತ್ತು ತರಕಾರಿ ತಿನ್ನಿ,draft
+advice.eat_fruits_veg,te,advice,,Eat fruits and vegetables,"పండ్లు, కూరగాయలు తినండి",draft
+advice.sleep_well,kn,advice,,Sleep well at night,ರಾತ್ರಿ ಚೆನ್ನಾಗಿ ನಿದ್ದೆ ಮಾಡಿ,draft
+advice.sleep_well,te,advice,,Sleep well at night,రాత్రి బాగా నిద్రపోండి,draft
+advice.check_sugar,kn,advice,,Check blood sugar regularly,ರಕ್ತದ ಸಕ್ಕರೆಯನ್ನು ನಿಯಮಿತವಾಗಿ ಪರೀಕ್ಷಿಸಿ,draft
+advice.check_sugar,te,advice,,Check blood sugar regularly,రక్తంలో చక్కెరను క్రమం తప్పకుండా పరీక్షించుకోండి,draft
+advice.check_bp,kn,advice,,Check blood pressure regularly,ರಕ್ತದೊತ್ತಡವನ್ನು ನಿಯಮಿತವಾಗಿ ಪರೀಕ್ಷಿಸಿ,draft
+advice.check_bp,te,advice,,Check blood pressure regularly,రక్తపోటును క్రమం తప్పకుండా పరీక్షించుకోండి,draft
+advice.warm_water_gargle,kn,advice,,Gargle with warm salt water,ಬಿಸಿ ಉಪ್ಪು ನೀರಿನಿಂದ ಬಾಯಿ ಮುಕ್ಕಳಿಸಿ,draft
+advice.warm_water_gargle,te,advice,,Gargle with warm salt water,గోరువెచ్చని ఉప్పు నీటితో పుక్కిలించండి,draft
+advice.steam_inhalation,kn,advice,,Take steam inhalation,ಹಬೆ ತೆಗೆದುಕೊಳ್ಳಿ,draft
+advice.steam_inhalation,te,advice,,Take steam inhalation,ఆవిరి పట్టండి,draft
+advice.light_food,kn,advice,,Eat light food that is easy to digest,ಸುಲಭವಾಗಿ ಜೀರ್ಣವಾಗುವ ಹಗುರ ಆಹಾರ ತಿನ್ನಿ,draft
+advice.light_food,te,advice,,Eat light food that is easy to digest,తేలికగా జీర్ణమయ్యే ఆహారం తినండి,draft
+advice.drink_ors,kn,advice,,Drink ORS after every loose stool,ಪ್ರತಿ ಬಾರಿ ಭೇದಿಯಾದ ನಂತರ ORS ಕುಡಿಯಿರಿ,draft
+advice.drink_ors,te,advice,,Drink ORS after every loose stool,ప్రతి విరేచనం తర్వాత ORS తాగండి,draft
+advice.boiled_water,kn,advice,,Drink boiled and cooled water,ಕುದಿಸಿ ಆರಿಸಿದ ನೀರು ಕುಡಿಯಿರಿ,draft
+advice.boiled_water,te,advice,,Drink boiled and cooled water,కాచి చల్లార్చిన నీళ్ళు తాగండి,draft
+advice.avoid_outside_food,kn,advice,,Avoid outside food,ಹೊರಗಿನ ಆಹಾರ ತಿನ್ನಬೇಡಿ,draft
+advice.avoid_outside_food,te,advice,,Avoid outside food,బయటి ఆహారం తినకండి,draft
+advice.wash_hands,kn,advice,,Wash hands before eating,ಊಟದ ಮೊದಲು ಕೈ ತೊಳೆಯಿರಿ,draft
+advice.wash_hands,te,advice,,Wash hands before eating,భోజనానికి ముందు చేతులు కడుక్కోండి,draft
+advice.foot_care,kn,advice,,Check your feet every day for wounds,ಪ್ರತಿದಿನ ಕಾಲುಗಳಲ್ಲಿ ಗಾಯವಿದೆಯೇ ಎಂದು ನೋಡಿ,draft
+advice.foot_care,te,advice,,Check your feet every day for wounds,ప్రతిరోజూ పాదాలపై గాయాలు ఉన్నాయేమో చూసుకోండి,draft
+advice.no_self_medication,kn,advice,,Do not stop medicines without asking the doctor,ವೈದ್ಯರನ್ನು ಕೇಳದೆ ಔಷಧಿ ನಿಲ್ಲಿಸಬೇಡಿ,draft
+advice.no_self_medication,te,advice,,Do not stop medicines without asking the doctor,డాక్టర్‌ను అడగకుండా మందులు ఆపకండి,draft
+advice.come_if_worse,kn,advice,,Come back early if you feel worse,ತೊಂದರೆ ಹೆಚ್ಚಾದರೆ ಬೇಗ ಬನ್ನಿ,draft
+advice.come_if_worse,te,advice,,Come back early if you feel worse,సమస్య ఎక్కువైతే త్వరగా రండి,draft
+advice.fasting_blood_test,kn,advice,,Get a fasting blood test before the next visit,ಮುಂದಿನ ಭೇಟಿಗೆ ಮೊದಲು ಖಾಲಿ ಹೊಟ್ಟೆಯಲ್ಲಿ ರಕ್ತ ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ,draft
+advice.fasting_blood_test,te,advice,,Get a fasting blood test before the next visit,తదుపరి సందర్శనకు ముందు పరగడుపున రక్త పరీక్ష చేయించుకోండి,draft
+advice.bring_reports,kn,advice,,Bring this paper and your reports next time,ಮುಂದಿನ ಬಾರಿ ಈ ಚೀಟಿ ಮತ್ತು ರಿಪೋರ್ಟ್‌ಗಳನ್ನು ತನ್ನಿ,draft
+advice.bring_reports,te,advice,,Bring this paper and your reports next time,"వచ్చేసారి ఈ చీటీ, రిపోర్టులు తీసుకురండి",draft
+advice.avoid_cold_drinks,kn,advice,,Avoid cold drinks and ice cream,ತಂಪು ಪಾನೀಯ ಮತ್ತು ಐಸ್ ಕ್ರೀಮ್ ಬೇಡ,draft
+advice.avoid_cold_drinks,te,advice,,Avoid cold drinks and ice cream,"చల్లని పానీయాలు, ఐస్ క్రీమ్ వద్దు",draft
+advice.reduce_weight,kn,advice,,Try to reduce your weight,ತೂಕ ಕಡಿಮೆ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ,draft
+advice.reduce_weight,te,advice,,Try to reduce your weight,బరువు తగ్గడానికి ప్రయత్నించండి,draft

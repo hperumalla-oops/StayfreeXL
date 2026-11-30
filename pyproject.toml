@@ -1,0 +1,8 @@
+[project]
+name = "stayfree-xl"
+version = "0.1.0"
+description = "Voice-first OPD prescription assistant"
+requires-python = ">=3.11"
+
+[tool.vercel]
+entrypoint = "app.main:app"

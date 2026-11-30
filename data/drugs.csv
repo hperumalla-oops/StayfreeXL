@@ -1,0 +1,42 @@
+id,generic_name,brand_names,form,unit,strengths,max_single_dose,max_daily_dose,translit_kn,translit_te,transliteration_verified,clinically_reviewed
+paracetamol,Paracetamol,Dolo|Crocin|Calpol|Paracip|PCM,tablet,mg,500|650,1000,4000,Dolo=ಡೋಲೋ|Crocin=ಕ್ರೋಸಿನ್,Dolo=డోలో|Crocin=క్రోసిన్,false,false
+amlodipine,Amlodipine,Amlo|Amlong|Stamlo|Amlodac|Amlokind,tablet,mg,2.5|5|10,10,10,Amlo=ಆಮ್ಲೋ|Amlong=ಆಮ್ಲಾಂಗ್,Amlo=ఆమ్లో|Amlong=ఆమ్లాంగ్,false,false
+metformin,Metformin,Glycomet|Gluformin|Obimet|Glyciphage,tablet,mg,500|850|1000,1000,2550,Glycomet=ಗ್ಲೈಕೊಮೆಟ್,Glycomet=గ్లైకోమెట్,false,false
+telmisartan,Telmisartan,Telma|Telsartan|Telmikind|Tazloc,tablet,mg,20|40|80,80,80,Telma=ಟೆಲ್ಮಾ,Telma=టెల్మా,false,false
+atorvastatin,Atorvastatin,Atorva|Storvas|Atocor|Lipvas,tablet,mg,10|20|40|80,80,80,Atorva=ಅಟೋರ್ವಾ,Atorva=అటోర్వా,false,false
+rosuvastatin,Rosuvastatin,Rosuvas|Rozavel|Rozucor,tablet,mg,5|10|20|40,40,40,,,false,false
+pantoprazole,Pantoprazole,Pan|Pantocid|Pantop|Pan 40,tablet,mg,20|40,40,80,Pan=ಪ್ಯಾನ್,Pan=ప్యాన్,false,false
+pantoprazole_domperidone,Pantoprazole + Domperidone,Pan-D|Pantocid-D|Pantop-D|Pan D,capsule,mg,40,40,80,Pan-D=ಪ್ಯಾನ್-ಡಿ,Pan-D=ప్యాన్-డి,false,false
+omeprazole,Omeprazole,Omez|Ocid|Omee,capsule,mg,20|40,40,40,,,false,false
+famotidine,Famotidine,Famocid|Topcid,tablet,mg,20|40,40,80,,,false,false
+domperidone,Domperidone,Domstal|Vomistop|Domcolic,tablet,mg,10,10,30,,,false,false
+ondansetron,Ondansetron,Emeset|Ondem|Vomikind,tablet,mg,4|8,8,24,,,false,false
+azithromycin,Azithromycin,Azee|Azithral|Zithrox|Aziwok,tablet,mg,250|500,500,500,Azee=ಅಜೀ,Azee=అజీ,false,false
+amoxicillin,Amoxicillin,Mox|Novamox|Amoxil,capsule,mg,250|500,1000,3000,,,false,false
+amoxicillin_clavulanate,Amoxicillin + Clavulanate,Augmentin|Clavam|Moxclav|Amoxyclav,tablet,mg,375|625|1000,1000,3000,,,false,false
+cefixime,Cefixime,Taxim-O|Zifi|Cefspan|Mahacef,tablet,mg,100|200,200,400,,,false,false
+ciprofloxacin,Ciprofloxacin,Ciplox|Cifran|Ciprobid,tablet,mg,250|500|750,750,1500,,,false,false
+doxycycline,Doxycycline,Doxy-1|Doxt|Microdox,capsule,mg,100,100,200,,,false,false
+metronidazole,Metronidazole,Flagyl|Metrogyl|Metron,tablet,mg,200|400,800,2400,,,false,false
+albendazole,Albendazole,Zentel|Bandy|Noworm,tablet,mg,400,400,400,,,false,false
+cetirizine,Cetirizine,Cetzine|Okacet|Alerid|Cetcip,tablet,mg,10,10,10,,,false,false
+levocetirizine,Levocetirizine,Levocet|Teczine|Xyzal|Lecope,tablet,mg,5,5,10,,,false,false
+montelukast,Montelukast,Montair|Romilast|Montek,tablet,mg,4|5|10,10,10,,,false,false
+montelukast_levocetirizine,Montelukast + Levocetirizine,Montair-LC|Montek-LC|Monticope,tablet,mg,10,10,10,,,false,false
+salbutamol,Salbutamol,Asthalin|Ventorlin,tablet,mg,2|4,4,16,,,false,false
+ibuprofen,Ibuprofen,Brufen|Ibugesic,tablet,mg,200|400|600,800,2400,,,false,false
+diclofenac,Diclofenac,Voveran|Dynapar|Diclomol,tablet,mg,50|75|100,100,150,,,false,false
+mefenamic_acid,Mefenamic acid,Meftal|Meftal-Forte|Ponstan,tablet,mg,250|500,500,1500,,,false,false
+glimepiride,Glimepiride,Amaryl|Glimisave|Glimy|Glimestar,tablet,mg,1|2|3|4,4,8,,,false,false
+vildagliptin,Vildagliptin,Galvus|Zomelis|Jalra,tablet,mg,50,50,100,,,false,false
+losartan,Losartan,Losar|Losacar|Repace|Covance,tablet,mg,25|50|100,100,100,,,false,false
+atenolol,Atenolol,Aten|Tenormin|Betacard,tablet,mg,25|50|100,100,100,,,false,false
+metoprolol,Metoprolol,Met XL|Metolar|Betaloc|Starpress XL,tablet,mg,25|50|100,100,200,,,false,false
+aspirin,Aspirin,Ecosprin|Disprin|Loprin,tablet,mg,75|150|325,325,325,,,false,false
+clopidogrel,Clopidogrel,Clopilet|Deplatt|Clopitab,tablet,mg,75,75,75,,,false,false
+levothyroxine,Levothyroxine,Thyronorm|Eltroxin|Thyrox,tablet,mcg,25|50|75|100|125,200,200,,,false,false
+prednisolone,Prednisolone,Wysolone|Omnacortil,tablet,mg,5|10|20|40,60,60,,,false,false
+iron_folic_acid,Iron + Folic acid,IFA|Livogen|Ferium|Autrin|Iron folic acid,tablet,mg,,,,,,false,false
+calcium_vitamin_d3,Calcium + Vitamin D3,Shelcal|Calcimax|Cipcal|Calcium D3,tablet,mg,500,1000,1500,,,false,false
+vitamin_b_complex,Vitamin B complex,Becosules|Neurobion|B complex,capsule,mg,,,,,,false,false
+ors,Oral rehydration salts,ORS|Electral|Enerzal,sachet,g,,,,,,false,false
