@@ -114,7 +114,8 @@ def build_providers(settings: Settings, catalog_loader) -> Providers:
 
     # ---- Auth
     if not fake and settings.supabase_auth_enabled:
-        auth: AuthProvider = SupabaseAuth(settings.key("SUPABASE_URL"), settings.key("SUPABASE_JWT_SECRET"))
+        auth: AuthProvider = SupabaseAuth(settings.key("SUPABASE_URL"), settings.key("SUPABASE_JWT_SECRET"),
+                                          guest=DemoAuth(settings.APP_SECRET) if settings.GUEST_LOGIN else None)
     else:
         auth = DemoAuth(settings.APP_SECRET)
     info["auth"] = ProviderInfo(auth.mode, auth.mode == "supabase")

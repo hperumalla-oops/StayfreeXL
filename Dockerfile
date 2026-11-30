@@ -1,4 +1,11 @@
 # syntax=docker/dockerfile:1
+FROM node:22-slim AS web
+WORKDIR /frontend
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY frontend/ ./
+RUN npm run build
+
 FROM python:3.12-slim AS build
 WORKDIR /build
 COPY requirements.txt .
@@ -10,7 +17,7 @@ RUN useradd --create-home --uid 10001 app && mkdir -p /data && chown app:app /da
 COPY --from=build /install /usr/local
 WORKDIR /srv
 COPY app ./app
-COPY web ./web
+COPY --from=web /web/dist ./web/dist
 COPY data ./data
 COPY db ./db
 COPY models ./models

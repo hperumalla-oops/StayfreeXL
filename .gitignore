@@ -6,3 +6,5 @@ __pycache__/
 .data/
 .vercel/
 *.egg-info/
+frontend/node_modules/
+web/dist/

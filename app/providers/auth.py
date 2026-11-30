@@ -34,9 +34,10 @@ class DemoAuth(AuthProvider):
 class SupabaseAuth(AuthProvider):
     mode = "supabase"
 
-    def __init__(self, url: str, jwt_secret: str = ""):
+    def __init__(self, url: str, jwt_secret: str = "", guest: DemoAuth | None = None):
         self.url = url.rstrip("/")
         self.jwt_secret = jwt_secret
+        self.guest = guest  # accepts guest-doctor sessions alongside Supabase ones
         self._jwks = jwt.PyJWKClient(f"{self.url}/auth/v1/.well-known/jwks.json", cache_keys=True, lifespan=3600)
 
     def _verify_sync(self, token: str) -> dict:
@@ -50,6 +51,13 @@ class SupabaseAuth(AuthProvider):
         return jwt.decode(token, key.key, algorithms=["ES256", "RS256", "EdDSA"], audience="authenticated")
 
     async def verify(self, token: str) -> AuthUser:
+        if self.guest is not None:
+            try:
+                aud = jwt.decode(token, options={"verify_signature": False}).get("aud")
+            except jwt.PyJWTError as e:
+                raise AuthError(f"Invalid session: {e}") from e
+            if aud == "stayfree-demo":
+                return await self.guest.verify(token)
         try:
             claims = await asyncio.to_thread(self._verify_sync, token)
         except AuthError:

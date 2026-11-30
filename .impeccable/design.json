@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T12:00:00.000Z",
+  "title": "Design System: Stayfree XL",
+  "extensions": {
+    "colorMeta": {
+      "accent": { "role": "primary", "displayName": "Clinical Teal", "canonical": "#0e7490", "tonalRamp": ["#083344", "#0b5368", "#0b6079", "#0e7490", "#2b8fa8", "#7cc0d1", "#bfe0e8", "#e8f4f7"] },
+      "accent-hover": { "role": "primary", "displayName": "Deep Teal", "canonical": "#0b6079", "tonalRamp": ["#062a36", "#08404f", "#0b5368", "#0b6079", "#2a7c93", "#73b1c2", "#bcdbe3", "#e8f4f7"] },
+      "accent-ink": { "role": "primary", "displayName": "Teal Ink", "canonical": "#0b5368", "tonalRamp": ["#05222b", "#083a49", "#0b5368", "#1a6a80", "#4b8fa2", "#8db8c4", "#c7dfe5", "#eef6f8"] },
+      "accent-soft": { "role": "primary", "displayName": "Teal Wash", "canonical": "#e8f4f7", "tonalRamp": ["#0b5368", "#2b8fa8", "#7cc0d1", "#a9d6e1", "#cfe8ee", "#e0f0f4", "#e8f4f7", "#f4fafb"] },
+      "accent-line": { "role": "primary", "displayName": "Teal Hairline", "canonical": "#bfe0e8", "tonalRamp": ["#0b5368", "#2b8fa8", "#7cc0d1", "#a3d1dd", "#bfe0e8", "#d4eaf0", "#e8f4f7", "#f4fafb"] },
+      "doctor-tint": { "role": "primary", "displayName": "Doctor Tint", "canonical": "#f3f9fb", "tonalRamp": ["#0b5368", "#7cc0d1", "#bfe0e8", "#d9edf2", "#e8f4f7", "#eef7f9", "#f3f9fb", "#fafdfe"] },
+      "patient": { "role": "secondary", "displayName": "Patient Green", "canonical": "#166534", "tonalRamp": ["#052e16", "#14532d", "#166534", "#15803d", "#4caf6e", "#8fd1a5", "#b6e2c3", "#effaf2"] },
+      "patient-soft": { "role": "secondary", "displayName": "Patient Wash", "canonical": "#effaf2", "tonalRamp": ["#166534", "#4caf6e", "#8fd1a5", "#b6e2c3", "#d3efdc", "#e4f6ea", "#effaf2", "#f8fdf9"] },
+      "patient-line": { "role": "secondary", "displayName": "Patient Hairline", "canonical": "#b6e2c3", "tonalRamp": ["#14532d", "#166534", "#4caf6e", "#8fd1a5", "#b6e2c3", "#d3efdc", "#e4f6ea", "#effaf2"] },
+      "red": { "role": "tertiary", "displayName": "Blocking Red", "canonical": "#b42318", "tonalRamp": ["#55160c", "#7a1a10", "#b42318", "#d92d20", "#f04438", "#f6a39b", "#f6c8c2", "#fef3f2"] },
+      "red-soft": { "role": "tertiary", "displayName": "Red Wash", "canonical": "#fef3f2", "tonalRamp": ["#b42318", "#f04438", "#f6a39b", "#f6c8c2", "#fbe0dc", "#fdeae7", "#fef3f2", "#fffbfa"] },
+      "red-line": { "role": "tertiary", "displayName": "Red Hairline", "canonical": "#f6c8c2", "tonalRamp": ["#7a1a10", "#b42318", "#f04438", "#f6a39b", "#f6c8c2", "#fbe0dc", "#fef3f2", "#fffbfa"] },
+      "amber": { "role": "tertiary", "displayName": "Warning Amber", "canonical": "#93510b", "tonalRamp": ["#4e2a06", "#6f3d08", "#93510b", "#b86e12", "#e9b866", "#f5d79e", "#fbe9c6", "#fffaeb"] },
+      "amber-soft": { "role": "tertiary", "displayName": "Amber Wash", "canonical": "#fffaeb", "tonalRamp": ["#93510b", "#e9b866", "#f5d79e", "#fbe9c6", "#fdf1d8", "#fef6e2", "#fffaeb", "#fffdf7"] },
+      "amber-line": { "role": "tertiary", "displayName": "Amber Hairline", "canonical": "#f5d79e", "tonalRamp": ["#6f3d08", "#93510b", "#b86e12", "#e9b866", "#f5d79e", "#fbe9c6", "#fffaeb", "#fffdf7"] },
+      "rec": { "role": "tertiary", "displayName": "Recording Red", "canonical": "#d92d20", "tonalRamp": ["#55160c", "#912018", "#b42318", "#d92d20", "#f04438", "#f97066", "#fda29b", "#fef3f2"] },
+      "bg": { "role": "neutral", "displayName": "Slate Ground", "canonical": "#f6f8fa", "tonalRamp": ["#0f172a", "#334155", "#5b6577", "#94a3b8", "#cdd5df", "#e3e8ee", "#f6f8fa", "#fbfcfd"] },
+      "surface": { "role": "neutral", "displayName": "Paper White", "canonical": "#ffffff", "tonalRamp": ["#0f172a", "#334155", "#5b6577", "#94a3b8", "#cdd5df", "#e3e8ee", "#f9fafb", "#ffffff"] },
+      "surface-2": { "role": "neutral", "displayName": "Mist", "canonical": "#f9fafb", "tonalRamp": ["#0f172a", "#334155", "#5b6577", "#94a3b8", "#cdd5df", "#e3e8ee", "#f6f8fa", "#f9fafb"] },
+      "ink": { "role": "neutral", "displayName": "Slate Ink", "canonical": "#0f172a", "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#5b6577", "#94a3b8", "#cdd5df", "#f6f8fa"] },
+      "ink-2": { "role": "neutral", "displayName": "Slate 700", "canonical": "#334155", "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#5b6577", "#94a3b8", "#cdd5df", "#f6f8fa"] },
+      "ink-3": { "role": "neutral", "displayName": "Slate Muted", "canonical": "#5b6577", "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#5b6577", "#94a3b8", "#cdd5df", "#f6f8fa"] },
+      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "#e3e8ee", "tonalRamp": ["#334155", "#5b6577", "#94a3b8", "#b8c2cf", "#cdd5df", "#e3e8ee", "#f6f8fa", "#ffffff"] },
+      "line-2": { "role": "neutral", "displayName": "Control Line", "canonical": "#cdd5df", "tonalRamp": ["#334155", "#5b6577", "#94a3b8", "#b8c2cf", "#cdd5df", "#e3e8ee", "#f6f8fa", "#ffffff"] }
+    },
+    "typographyMeta": {
+      "headline": { "displayName": "Headline", "purpose": "Page header patient name and home/login card titles (login steps to 24px)." },
+      "title": { "displayName": "Title", "purpose": "Card headers; empty-state titles at 17px." },
+      "transcript": { "displayName": "Transcript", "purpose": "Live transcript turns, sized to read across a desk." },
+      "body": { "displayName": "Body", "purpose": "Default text and input values, with Inter cv11/ss01." },
+      "control": { "displayName": "Control", "purpose": "Buttons, tabs, rail items, flag text." },
+      "label": { "displayName": "Label", "purpose": "Field labels, hints, stepper labels, banner text. Sentence case." },
+      "meta": { "displayName": "Meta", "purpose": "Badges, speaker pills, rail section label, table header, timestamps." },
+      "script-confirm": { "displayName": "Script Confirm", "purpose": "The patient's language confirmation line in Kannada/Telugu." }
+    },
+    "shadows": [
+      { "name": "shadow-1", "value": "0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.06)", "purpose": "Every card at rest." },
+      { "name": "shadow-2", "value": "0 2px 4px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.08)", "purpose": "Floating or must-press objects: Record button, sticky save bar, login/home card, toast, slide-over rail, preview sheet." },
+      { "name": "button-hairline", "value": "0 1px 1px rgba(15, 23, 42, 0.04)", "purpose": "Secondary buttons." },
+      { "name": "focus-ring-input", "value": "0 0 0 3px rgba(14, 116, 144, 0.28)", "purpose": "Input/select/textarea focus, with teal border." },
+      { "name": "step-halo", "value": "0 0 0 4px #e8f4f7", "purpose": "Current stepper dot." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Default ease-out for landings, slide-over rail, scrim, pulse." },
+      { "name": "land", "value": "0.45s ease, translateY(6px) + fade", "purpose": "New transcript turns arriving; toast uses 0.3s." },
+      { "name": "control-transition", "value": "0.15s background, border-color, box-shadow", "purpose": "Buttons and inputs hover/focus." },
+      { "name": "rail-slide", "value": "transform 0.28s ease", "purpose": "Slide-over rail at ≤860px." },
+      { "name": "record-press", "value": "scale(0.985), 0.2s ease", "purpose": "Record button active state." },
+      { "name": "reduced-motion", "value": "all animation/transition durations 0.01ms", "purpose": "prefers-reduced-motion: reduce." }
+    ],
+    "breakpoints": [
+      { "name": "stack", "value": "1180px", "purpose": "Two columns merge into one stack: Record, transcript, language, intake; review stacks; sticky panels release." },
+      { "name": "compact", "value": "860px", "purpose": "Rail becomes slide-over behind a top bar; stepper becomes n/5 pill; medicine fields get visible labels; 16px page padding." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one teal action per region: New patient, Save changes, Approve, Print both copies.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">New patient</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 14px; border-radius: 8px; font: 500 14px/1.5 Inter, system-ui, sans-serif; cursor: pointer; transition: background 0.15s, border-color 0.15s, box-shadow 0.15s; } .ds-btn-primary { background: var(--accent, #0e7490); border: 1px solid var(--accent, #0e7490); color: #fff; } .ds-btn-primary:hover { background: var(--accent-hover, #0b6079); border-color: var(--accent-hover, #0b6079); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #0e7490); outline-offset: 2px; } .ds-btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Default white button for non-primary actions: Run demo consult, Add medicine, Open.",
+      "html": "<button class=\"ds-btn-secondary\">Run demo consult</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line-2, #cdd5df); background: var(--surface, #fff); color: var(--ink, #0f172a); font: 500 14px/1.5 Inter, system-ui, sans-serif; box-shadow: 0 1px 1px rgba(15,23,42,0.04); cursor: pointer; transition: background 0.15s, border-color 0.15s; } .ds-btn-secondary:hover { background: var(--surface-2, #f9fafb); border-color: #b8c2cf; } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent, #0e7490); outline-offset: 2px; }"
+    },
+    {
+      "name": "Record Button",
+      "kind": "custom",
+      "refersTo": "button-record",
+      "description": "Signature 64px Record/Stop control; teal at rest, recording red while live.",
+      "html": "<button class=\"ds-rec\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"2\" width=\"6\" height=\"12\" rx=\"3\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><path d=\"M12 19v3\"/></svg>Record</button>",
+      "css": ".ds-rec { width: 100%; height: 64px; border: 0; border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 12px; font: 650 18px/1 Inter, system-ui, sans-serif; color: #fff; background: var(--accent, #0e7490); box-shadow: 0 2px 4px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.08); cursor: pointer; transition: background 0.2s, transform 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-rec:hover { background: var(--accent-hover, #0b6079); } .ds-rec:active { transform: scale(0.985); } .ds-rec:focus-visible { outline: 2px solid var(--accent, #0e7490); outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labelled plain input; teal border and ring on focus.",
+      "html": "<label class=\"ds-field\"><span>Patient name</span><input class=\"ds-input\" value=\"Ramesh Kumar\"></label>",
+      "css": ".ds-field { display: grid; gap: 6px; font-family: Inter, system-ui, sans-serif; } .ds-field > span { font-size: 13px; font-weight: 500; color: var(--ink-2, #334155); } .ds-input { height: 38px; padding: 0 11px; border: 1px solid var(--line-2, #cdd5df); border-radius: 8px; background: #fff; font: 400 15px Inter, system-ui, sans-serif; color: var(--ink, #0f172a); transition: border-color 0.15s, box-shadow 0.15s; } .ds-input:hover { border-color: #b8c2cf; } .ds-input:focus { outline: none; border-color: var(--accent, #0e7490); box-shadow: 0 0 0 3px rgba(14,116,144,0.28); }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White card with hairline header row and optional aside.",
+      "html": "<section class=\"ds-card\"><header class=\"ds-card-h\"><h2>Live transcript</h2><span class=\"ds-card-aside\">7 turns</span></header><div class=\"ds-card-b\">Turns land here as the consult runs.</div></section>",
+      "css": ".ds-card { background: #fff; border: 1px solid var(--line, #e3e8ee); border-radius: 12px; box-shadow: 0 1px 2px rgba(15,23,42,0.05), 0 1px 3px rgba(15,23,42,0.06); font-family: Inter, system-ui, sans-serif; color: var(--ink, #0f172a); } .ds-card-h { display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-bottom: 1px solid var(--line, #e3e8ee); } .ds-card-h h2 { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.005em; } .ds-card-aside { margin-left: auto; font-size: 13px; color: var(--ink-3, #5b6577); } .ds-card-b { padding: 16px 18px; font-size: 15px; }"
+    },
+    {
+      "name": "Status Badges",
+      "kind": "chip",
+      "refersTo": "badge-accent",
+      "description": "24px pills: accent, patient/approved green, blocking red, amber draft.",
+      "html": "<span class=\"ds-badge ds-accent\">From dictation</span> <span class=\"ds-badge ds-green\">KN</span> <span class=\"ds-badge ds-red\">2 blocking</span> <span class=\"ds-badge ds-amber\">draft</span>",
+      "css": ".ds-badge { display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 999px; font: 600 12px Inter, system-ui, sans-serif; border: 1px solid; white-space: nowrap; } .ds-accent { background: #e8f4f7; border-color: #bfe0e8; color: #0b5368; } .ds-green { background: #effaf2; border-color: #b6e2c3; color: #166534; } .ds-red { background: #fef3f2; border-color: #f6c8c2; color: #b42318; } .ds-amber { background: #fffaeb; border-color: #f5d79e; color: #93510b; }"
+    },
+    {
+      "name": "Flag",
+      "kind": "custom",
+      "refersTo": "flag-amber",
+      "description": "Inline validation flag; red solid blocks approval, amber dashed needs acknowledgement. Suggestion chips inside.",
+      "html": "<div class=\"ds-flag ds-flag-amber\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/></svg><div>Duration not stated for Amlo 5.<div class=\"ds-chips\"><button class=\"ds-chip\">5 days</button></div></div></div><div class=\"ds-flag ds-flag-red\">Dose above catalog maximum.</div>",
+      "css": ".ds-flag { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 8px; font: 400 14px/1.45 Inter, system-ui, sans-serif; margin-bottom: 8px; } .ds-flag svg { flex: none; margin-top: 1px; } .ds-flag-red { background: #fef3f2; color: #b42318; border: 1px solid #f6c8c2; } .ds-flag-amber { background: #fffaeb; color: #93510b; border: 1px dashed #e9b866; } .ds-chips { display: flex; gap: 6px; margin-top: 6px; } .ds-chip { height: 28px; padding: 0 10px; border-radius: 999px; border: 1px solid #bfe0e8; background: #fff; color: #0b5368; font: 500 13px Inter, system-ui, sans-serif; cursor: pointer; } .ds-chip:hover { background: #e8f4f7; } .ds-chip:focus-visible { outline: 2px solid #0e7490; outline-offset: 2px; }"
+    },
+    {
+      "name": "Rail Navigation",
+      "kind": "nav",
+      "refersTo": "rail-item-active",
+      "description": "Left rail list of today's consults; active item in teal wash.",
+      "html": "<nav class=\"ds-rail\"><div class=\"ds-rail-label\">Today's consults</div><button class=\"ds-recent\" aria-current=\"true\"><b>Ramesh Kumar · 42</b><span>02:03 pm · In review</span></button><button class=\"ds-recent\"><b>Unnamed patient</b><span>01:58 pm · Intake</span></button></nav>",
+      "css": ".ds-rail { width: 248px; background: #fff; border-right: 1px solid #e3e8ee; padding: 6px 10px; font-family: Inter, system-ui, sans-serif; } .ds-rail-label { font-size: 12px; font-weight: 600; color: #5b6577; padding: 12px 10px 6px; } .ds-recent { width: 100%; text-align: left; border: 0; background: none; cursor: pointer; padding: 8px 10px; border-radius: 8px; display: grid; gap: 1px; } .ds-recent:hover { background: #f9fafb; } .ds-recent[aria-current=\"true\"] { background: #e8f4f7; } .ds-recent b { font-size: 13px; font-weight: 600; color: #0f172a; } .ds-recent span { font-size: 12px; color: #5b6577; font-variant-numeric: tabular-nums; } .ds-recent:focus-visible { outline: 2px solid #0e7490; outline-offset: 2px; }"
+    },
+    {
+      "name": "Consult Stepper",
+      "kind": "nav",
+      "description": "Five-step mode stepper; done solid teal, current ringed with halo.",
+      "html": "<ol class=\"ds-stepper\"><li class=\"ds-step done\"><span class=\"ds-dot\">1</span>Intake</li><li class=\"ds-step now\"><span class=\"ds-dot\">2</span>Conversation</li><li class=\"ds-step\"><span class=\"ds-dot\">3</span>Prescription</li></ol>",
+      "css": ".ds-stepper { display: flex; align-items: center; list-style: none; margin: 0; padding: 0; font-family: Inter, system-ui, sans-serif; } .ds-step { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: #5b6577; } .ds-step + .ds-step::before { content: \"\"; width: 24px; height: 1px; background: #cdd5df; margin: 0 10px; } .ds-dot { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid #cdd5df; display: grid; place-items: center; background: #fff; font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-step.done { color: #334155; } .ds-step.done .ds-dot { background: #0e7490; border-color: #0e7490; color: #fff; } .ds-step.now { color: #0b5368; font-weight: 600; } .ds-step.now .ds-dot { border-color: #0e7490; color: #0b5368; box-shadow: 0 0 0 4px #e8f4f7; }"
+    },
+    {
+      "name": "Language Confirm",
+      "kind": "custom",
+      "refersTo": "language-confirm",
+      "description": "The patient's one touch: green card, 56px checkbox, confirmation in script.",
+      "html": "<div class=\"ds-lang\"><label class=\"ds-lang-confirm\"><input type=\"checkbox\" checked><span><span class=\"ds-yes\" lang=\"kn\">ಹೌದು, ಕನ್ನಡ</span><small>Kannada confirmed by the patient</small></span></label></div>",
+      "css": ".ds-lang { border: 2px solid #166534; background: #effaf2; border-radius: 12px; padding: 16px; } .ds-lang-confirm { display: flex; align-items: center; gap: 16px; cursor: pointer; } .ds-lang-confirm input { appearance: none; width: 56px; height: 56px; border-radius: 12px; border: 2.5px solid #166534; background: #fff; display: grid; place-items: center; margin: 0; cursor: pointer; flex: none; } .ds-lang-confirm input:checked { background: #166534; } .ds-lang-confirm input:checked::after { content: \"\"; width: 22px; height: 12px; border-left: 4px solid #fff; border-bottom: 4px solid #fff; transform: translateY(-3px) rotate(-45deg); } .ds-lang-confirm input:focus-visible { outline: 2px solid #0e7490; outline-offset: 2px; } .ds-yes { display: block; font: 600 26px/1.25 'Noto Sans Kannada', 'Noto Sans Telugu', Inter, sans-serif; color: #166534; } .ds-lang-confirm small { display: block; font: 500 13px Inter, system-ui, sans-serif; color: #334155; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Consult Desk",
+    "overview": "Stayfree XL is the category standard played straight: a calm clinical workspace at Stripe Dashboard craft, built for a high-volume government OPD where a doctor and patient share one laptop across a desk. White cards sit on a cool slate ground, separated by 1px hairlines and the faintest shadows. One deep teal carries every primary action and every \"you are here\" signal. Nothing is decorative, nothing is metaphorical, and there are no KPI tiles. The live consult is the centre of gravity, and state is never ambiguous.\n\nColour is semantic before it is aesthetic. Teal belongs to the doctor and the app (actions, selection, current step, doctor turns). Green belongs to the patient and their language. Red and amber appear only for flags, blocking states and the live recording. If you can see a colour, it means something.\n\nDensity is moderate and glanceable: 36-38px controls, a 17px transcript line that reads at arm's length, Kannada and Telugu script given its own self-hosted Noto faces and line height. Light theme only, because OPD rooms are bright.",
+    "keyCharacteristics": [
+      "Light, flat-ish surfaces: white cards (12px radius) on slate #F6F8FA, 1px hairlines, quiet two-layer shadows.",
+      "A single teal accent; green reserved for the patient; red/amber reserved for flags and recording.",
+      "Inter for UI, Noto Sans Kannada/Telugu for script, tabular numerals everywhere numbers align.",
+      "Sentence-case labels; no uppercase eyebrows, no decoration.",
+      "One unmistakable primary action per view (Record, Approve, Print)."
+    ],
+    "rules": [
+      { "name": "The One Teal Rule", "body": "Teal marks action and position only: the primary button, the current selection, the current step, focus. It is never used as decoration or as a section colour.", "section": "colors" },
+      { "name": "The Green Belongs to the Patient Rule", "body": "Green appears only where the patient or their language is the subject (patient turns, language confirm, approved state). Never use green for a generic success toast or a doctor-side control.", "section": "colors" },
+      { "name": "The Flags-Only Rule", "body": "Red and amber are reserved for flags, blocking states, warnings that need acknowledgement, and live recording. A neutral message never borrows them for emphasis.", "section": "colors" },
+      { "name": "The Sentence-Case Rule", "body": "Every label, header and section name is sentence case at 12-13px/600 or 500. No uppercase tracking, no eyebrows above headings.", "section": "typography" },
+      { "name": "The Tabular Numbers Rule", "body": "Tokens, counts, versions, times and step indicators use tabular numerals so columns and counters never jitter.", "section": "typography" },
+      { "name": "The Script Gets Its Own Face Rule", "body": "Any Kannada or Telugu text (transcript, language segments, \"prints as\" previews) is set in the script stack with lang attributes; never let it fall to a system fallback.", "section": "typography" },
+      { "name": "The Quiet Lift Rule", "body": "Cards rest on shadow-1. Shadow-2 is reserved for the one thing that floats or must be pressed (Record, save bar, overlays). Never stack a heavier shadow to create emphasis.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep exactly one teal primary action visible per region (Record on consult, Approve/Print on review).",
+      "Do put every card on white with a 1px hairline (#E3E8EE), 12px radius and shadow-1, on the slate ground.",
+      "Do use green only for the patient, their language and the approved state.",
+      "Do show flags inline next to the field they concern, red solid and blocking, amber dashed until acknowledged.",
+      "Do set Kannada and Telugu in the self-hosted Noto script stack and give the transcript 17px.",
+      "Do use tabular numerals for tokens, counts, versions and times.",
+      "Do give every field a visible label once the medicine table loses its header at ≤860px.",
+      "Do respect reduced motion: all animations and transitions collapse to near zero."
+    ],
+    "donts": [
+      "Don't add decoration, illustration, metaphor or dashboard KPI tiles; the thesis refuses them.",
+      "Don't use uppercase eyebrows or kicker labels above headings; labels are sentence case.",
+      "Don't use teal, green, red or amber as section colours or for emphasis without meaning.",
+      "Don't introduce a dark theme or tinted card surfaces; the product runs in bright OPD rooms.",
+      "Don't raise card shadows above shadow-1 for emphasis; shadow-2 is for floating and pressable objects only.",
+      "Don't replace Inter with a display face for headings; hierarchy comes from weight (600-650) and size. (Inter is a deliberate user choice; the overused-font detector rule is suppressed for it.)"
+    ]
+  }
+}

@@ -73,6 +73,7 @@ async def status(request: Request):
         "app_name": st.settings.APP_NAME,
         "demo_mode": demo,
         "auth_mode": p.auth.mode,
+        "guest_login": isinstance(p.auth, DemoAuth) or getattr(p.auth, "guest", None) is not None,
         "deploy_target": st.settings.DEPLOY_TARGET,
         "database": "ok" if db_ok else "unreachable",
         "providers": providers,
@@ -87,9 +88,10 @@ async def status(request: Request):
 @router.post("/auth/demo")
 async def auth_demo(request: Request):
     auth = request.app.state.providers.auth
-    if not isinstance(auth, DemoAuth):
-        raise HTTPException(404, "Demo login is disabled because Supabase auth is configured")
-    return {"access_token": auth.issue(), "token_type": "bearer"}
+    guest = auth if isinstance(auth, DemoAuth) else getattr(auth, "guest", None)
+    if guest is None:
+        raise HTTPException(404, "Guest login is turned off (GUEST_LOGIN=false)")
+    return {"access_token": guest.issue(), "token_type": "bearer"}
 
 
 def ser_doctor(d) -> dict:

@@ -37,6 +37,8 @@ class Settings(BaseSettings):
     SUPABASE_ANON_KEY: str = ""
     SUPABASE_SERVICE_ROLE_KEY: str = ""
     SUPABASE_JWT_SECRET: str = ""
+    # "Continue as guest doctor": a shared demo account that works even when Supabase sign-in is on.
+    GUEST_LOGIN: bool = True
 
     OPENAI_API_KEY: str = ""
     OPENAI_STT_MODEL: str = "gpt-4o-transcribe"

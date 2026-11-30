@@ -117,10 +117,28 @@ install_error_handlers(app)
 app.include_router(router)
 app.mount("/static", StaticFiles(directory=str(ROOT_DIR / "app" / "static")), name="static")
 
-_INDEX = ROOT_DIR / "web" / "index.html"
+# The React app (frontend/) builds to web/dist. Hashed bundles and fonts are served from there.
+_DIST = ROOT_DIR / "web" / "dist"
+for _sub in ("assets", "fonts", "landing"):
+    if (_DIST / _sub).is_dir():
+        app.mount(f"/{_sub}", StaticFiles(directory=str(_DIST / _sub)), name=_sub)
+
+_FALLBACK = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{{APP_NAME}}</title>
+<style>body{font-family:system-ui,sans-serif;background:#f6f8fa;color:#0f172a;display:grid;place-items:center;min-height:100vh;margin:0}
+main{max-width:460px;padding:32px;background:#fff;border:1px solid #e3e8ee;border-radius:16px}</style></head>
+<body><main><h1>{{APP_NAME}}</h1><p>The web app has not been built yet. Run <code>npm ci && npm run build</code>
+in <code>frontend/</code>, or start with <code>docker compose up</code>, which builds it for you.</p></main></body></html>"""
+
+
+@app.get("/favicon.svg", include_in_schema=False)
+async def favicon():
+    from fastapi.responses import FileResponse
+
+    return FileResponse(_DIST / "favicon.svg") if (_DIST / "favicon.svg").exists() else HTMLResponse(status_code=404)
 
 
 @app.get("/", response_class=HTMLResponse, include_in_schema=False)
 async def index():
-    html = _INDEX.read_text(encoding="utf-8").replace("{{APP_NAME}}", settings.APP_NAME)
-    return HTMLResponse(html, headers={"Cache-Control": "no-cache"})
+    index_file = _DIST / "index.html"
+    html = index_file.read_text(encoding="utf-8") if index_file.exists() else _FALLBACK
+    return HTMLResponse(html.replace("{{APP_NAME}}", settings.APP_NAME), headers={"Cache-Control": "no-cache"})

@@ -7,3 +7,5 @@
 .pytest_cache
 tests
 services
+frontend/node_modules
+web/dist

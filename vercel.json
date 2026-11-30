@@ -1,10 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "cd frontend && npm ci --no-audit --no-fund && npm run build",
   "functions": {
     "app/main.py": {
       "maxDuration": 60,
       "memory": 2048,
-      "excludeFiles": "{tests/**,services/**,db/supabase/**,scripts/**,.venv/**,.data/**,**/__pycache__/**}"
+      "excludeFiles": "{tests/**,services/**,db/supabase/**,scripts/**,.venv/**,.data/**,**/__pycache__/**,frontend/**}"
     }
   },
   "crons": [

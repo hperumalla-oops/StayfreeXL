@@ -77,6 +77,7 @@ Placeholder values such as `<openai-key>` and `change-me` are treated as unset.
 | `INDIC_ASR_URL`, `INDIC_ASR_TOKEN` | Self-hosted IndicConformer service |
 | `DATABASE_URL` | Postgres. Defaults to the compose `db` service |
 | `SUPABASE_URL`, `SUPABASE_ANON_KEY` | Enable Supabase Auth |
+| `GUEST_LOGIN` | `true` (default) shows **Continue as guest doctor** even with Supabase on. All guests share one demo account and its consults |
 | `SUPABASE_SERVICE_ROLE_KEY` | Enables Supabase Storage |
 | `SUPABASE_JWT_SECRET` | Optional HS256 fallback. Tokens are normally verified through JWKS |
 | `APP_SECRET` | Signs demo sessions and file links. Generated at startup if unset (sessions reset on restart) |
@@ -160,6 +161,20 @@ HF_TOKEN=... docker compose --profile indic up
 
 It is used only for patient turns **after** the patient confirms their language, because it does no language
 detection.
+
+## Web app (frontend/)
+
+The doctor-facing app is React + Vite + TypeScript in `frontend/`. It builds to `web/dist`, which FastAPI serves
+at `/`. `docker compose up` builds it in a Node stage, and Vercel builds it with `buildCommand` in `vercel.json`.
+For local development:
+
+```bash
+cd frontend && npm ci
+npm run dev      # http://localhost:5173, proxies the API to the backend on :3000
+npm run build    # writes ../web/dist
+```
+
+Every editable field is a plain `<input>`, `<select>` or `<textarea>`, so doctors can dictate edits with Wispr Flow.
 
 ## Tests
 
