@@ -1,12 +1,13 @@
-.env
-.venv
-.data
-tests
-services
-scripts
-db/supabase
+# Leading "/" = only the top-level folder. A bare name would also drop app/services etc.
+/.env
+/.venv
+/.data
+/tests
+/services
+/scripts
+/db/supabase
+/.claude
+/.impeccable
+/frontend/node_modules
 **/__pycache__
 .pytest_cache
-.claude
-.impeccable
-frontend/node_modules
