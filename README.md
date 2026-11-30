@@ -110,7 +110,9 @@ Placeholder values such as `<openai-key>` and `change-me` are treated as unset.
 
 ## Vercel deployment
 
-Vercel auto-detects the FastAPI `app` in `app/main.py` (`pyproject.toml` also sets `tool.vercel.entrypoint`).
+Vercel runs the FastAPI app through `api/index.py`, which imports `app.main:app`. The built frontend in `web/dist`
+is served by Vercel's CDN, and every other path is rewritten to the function. Set Root Directory to `./` and the
+Framework Preset to "Other".
 `vercel.json` sets `maxDuration: 60`, 2 GB memory, `excludeFiles`, and two crons: `/internal/jobs/run` every
 5 minutes and `/internal/cron/retention` daily. The 5-minute cron needs a Pro plan, because Hobby allows daily
 crons only. Vercel Cron sends `Authorization: Bearer $CRON_SECRET` when `CRON_SECRET` is set.

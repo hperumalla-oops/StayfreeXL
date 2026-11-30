@@ -1,18 +1,19 @@
-
-
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "cd frontend && npm ci --no-audit --no-fund && npm run build",
+  "outputDirectory": "web/dist",
   "functions": {
-    "app/main.py": {
+    "api/index.py": {
       "maxDuration": 60,
       "memory": 2048,
-      "excludeFiles": "{tests/**,services/**,db/supabase/**,scripts/**,.venv/**,.data/**,**/__pycache__/**,frontend/**}"
+      "excludeFiles": "{tests/**,services/**,db/supabase/**,scripts/**,web/**,frontend/**,.venv/**,.data/**,**/__pycache__/**}"
     }
   },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index" }
+  ],
   "crons": [
     { "path": "/internal/jobs/run", "schedule": "0 4 * * *" },
     { "path": "/internal/cron/retention", "schedule": "0 3 * * *" }
   ]
 }
-

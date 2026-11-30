@@ -1,62 +1,526 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T12:00:00.000Z",
+  "generatedAt": "2026-11-30T18:00:00.000Z",
   "title": "Design System: Stayfree XL",
   "extensions": {
     "colorMeta": {
-      "accent": { "role": "primary", "displayName": "Clinical Teal", "canonical": "#0e7490", "tonalRamp": ["#083344", "#0b5368", "#0b6079", "#0e7490", "#2b8fa8", "#7cc0d1", "#bfe0e8", "#e8f4f7"] },
-      "accent-hover": { "role": "primary", "displayName": "Deep Teal", "canonical": "#0b6079", "tonalRamp": ["#062a36", "#08404f", "#0b5368", "#0b6079", "#2a7c93", "#73b1c2", "#bcdbe3", "#e8f4f7"] },
-      "accent-ink": { "role": "primary", "displayName": "Teal Ink", "canonical": "#0b5368", "tonalRamp": ["#05222b", "#083a49", "#0b5368", "#1a6a80", "#4b8fa2", "#8db8c4", "#c7dfe5", "#eef6f8"] },
-      "accent-soft": { "role": "primary", "displayName": "Teal Wash", "canonical": "#e8f4f7", "tonalRamp": ["#0b5368", "#2b8fa8", "#7cc0d1", "#a9d6e1", "#cfe8ee", "#e0f0f4", "#e8f4f7", "#f4fafb"] },
-      "accent-line": { "role": "primary", "displayName": "Teal Hairline", "canonical": "#bfe0e8", "tonalRamp": ["#0b5368", "#2b8fa8", "#7cc0d1", "#a3d1dd", "#bfe0e8", "#d4eaf0", "#e8f4f7", "#f4fafb"] },
-      "doctor-tint": { "role": "primary", "displayName": "Doctor Tint", "canonical": "#f3f9fb", "tonalRamp": ["#0b5368", "#7cc0d1", "#bfe0e8", "#d9edf2", "#e8f4f7", "#eef7f9", "#f3f9fb", "#fafdfe"] },
-      "patient": { "role": "secondary", "displayName": "Patient Green", "canonical": "#166534", "tonalRamp": ["#052e16", "#14532d", "#166534", "#15803d", "#4caf6e", "#8fd1a5", "#b6e2c3", "#effaf2"] },
-      "patient-soft": { "role": "secondary", "displayName": "Patient Wash", "canonical": "#effaf2", "tonalRamp": ["#166534", "#4caf6e", "#8fd1a5", "#b6e2c3", "#d3efdc", "#e4f6ea", "#effaf2", "#f8fdf9"] },
-      "patient-line": { "role": "secondary", "displayName": "Patient Hairline", "canonical": "#b6e2c3", "tonalRamp": ["#14532d", "#166534", "#4caf6e", "#8fd1a5", "#b6e2c3", "#d3efdc", "#e4f6ea", "#effaf2"] },
-      "red": { "role": "tertiary", "displayName": "Blocking Red", "canonical": "#b42318", "tonalRamp": ["#55160c", "#7a1a10", "#b42318", "#d92d20", "#f04438", "#f6a39b", "#f6c8c2", "#fef3f2"] },
-      "red-soft": { "role": "tertiary", "displayName": "Red Wash", "canonical": "#fef3f2", "tonalRamp": ["#b42318", "#f04438", "#f6a39b", "#f6c8c2", "#fbe0dc", "#fdeae7", "#fef3f2", "#fffbfa"] },
-      "red-line": { "role": "tertiary", "displayName": "Red Hairline", "canonical": "#f6c8c2", "tonalRamp": ["#7a1a10", "#b42318", "#f04438", "#f6a39b", "#f6c8c2", "#fbe0dc", "#fef3f2", "#fffbfa"] },
-      "amber": { "role": "tertiary", "displayName": "Warning Amber", "canonical": "#93510b", "tonalRamp": ["#4e2a06", "#6f3d08", "#93510b", "#b86e12", "#e9b866", "#f5d79e", "#fbe9c6", "#fffaeb"] },
-      "amber-soft": { "role": "tertiary", "displayName": "Amber Wash", "canonical": "#fffaeb", "tonalRamp": ["#93510b", "#e9b866", "#f5d79e", "#fbe9c6", "#fdf1d8", "#fef6e2", "#fffaeb", "#fffdf7"] },
-      "amber-line": { "role": "tertiary", "displayName": "Amber Hairline", "canonical": "#f5d79e", "tonalRamp": ["#6f3d08", "#93510b", "#b86e12", "#e9b866", "#f5d79e", "#fbe9c6", "#fffaeb", "#fffdf7"] },
-      "rec": { "role": "tertiary", "displayName": "Recording Red", "canonical": "#d92d20", "tonalRamp": ["#55160c", "#912018", "#b42318", "#d92d20", "#f04438", "#f97066", "#fda29b", "#fef3f2"] },
-      "bg": { "role": "neutral", "displayName": "Slate Ground", "canonical": "#f6f8fa", "tonalRamp": ["#0f172a", "#334155", "#5b6577", "#94a3b8", "#cdd5df", "#e3e8ee", "#f6f8fa", "#fbfcfd"] },
-      "surface": { "role": "neutral", "displayName": "Paper White", "canonical": "#ffffff", "tonalRamp": ["#0f172a", "#334155", "#5b6577", "#94a3b8", "#cdd5df", "#e3e8ee", "#f9fafb", "#ffffff"] },
-      "surface-2": { "role": "neutral", "displayName": "Mist", "canonical": "#f9fafb", "tonalRamp": ["#0f172a", "#334155", "#5b6577", "#94a3b8", "#cdd5df", "#e3e8ee", "#f6f8fa", "#f9fafb"] },
-      "ink": { "role": "neutral", "displayName": "Slate Ink", "canonical": "#0f172a", "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#5b6577", "#94a3b8", "#cdd5df", "#f6f8fa"] },
-      "ink-2": { "role": "neutral", "displayName": "Slate 700", "canonical": "#334155", "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#5b6577", "#94a3b8", "#cdd5df", "#f6f8fa"] },
-      "ink-3": { "role": "neutral", "displayName": "Slate Muted", "canonical": "#5b6577", "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#5b6577", "#94a3b8", "#cdd5df", "#f6f8fa"] },
-      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "#e3e8ee", "tonalRamp": ["#334155", "#5b6577", "#94a3b8", "#b8c2cf", "#cdd5df", "#e3e8ee", "#f6f8fa", "#ffffff"] },
-      "line-2": { "role": "neutral", "displayName": "Control Line", "canonical": "#cdd5df", "tonalRamp": ["#334155", "#5b6577", "#94a3b8", "#b8c2cf", "#cdd5df", "#e3e8ee", "#f6f8fa", "#ffffff"] }
+      "accent": {
+        "role": "primary",
+        "displayName": "Clinical Teal",
+        "canonical": "#0e7490",
+        "tonalRamp": [
+          "#083344",
+          "#0b5368",
+          "#0b6079",
+          "#0e7490",
+          "#2b8fa8",
+          "#7cc0d1",
+          "#bfe0e8",
+          "#e8f4f7"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Deep Teal",
+        "canonical": "#0b6079",
+        "tonalRamp": [
+          "#062a36",
+          "#08404f",
+          "#0b5368",
+          "#0b6079",
+          "#2a7c93",
+          "#73b1c2",
+          "#bcdbe3",
+          "#e8f4f7"
+        ]
+      },
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "Teal Ink",
+        "canonical": "#0b5368",
+        "tonalRamp": [
+          "#05222b",
+          "#083a49",
+          "#0b5368",
+          "#1a6a80",
+          "#4b8fa2",
+          "#8db8c4",
+          "#c7dfe5",
+          "#eef6f8"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Teal Wash",
+        "canonical": "#e8f4f7",
+        "tonalRamp": [
+          "#0b5368",
+          "#2b8fa8",
+          "#7cc0d1",
+          "#a9d6e1",
+          "#cfe8ee",
+          "#e0f0f4",
+          "#e8f4f7",
+          "#f4fafb"
+        ]
+      },
+      "accent-line": {
+        "role": "primary",
+        "displayName": "Teal Hairline",
+        "canonical": "#bfe0e8",
+        "tonalRamp": [
+          "#0b5368",
+          "#2b8fa8",
+          "#7cc0d1",
+          "#a3d1dd",
+          "#bfe0e8",
+          "#d4eaf0",
+          "#e8f4f7",
+          "#f4fafb"
+        ]
+      },
+      "doctor-tint": {
+        "role": "primary",
+        "displayName": "Doctor Tint",
+        "canonical": "#f3f9fb",
+        "tonalRamp": [
+          "#0b5368",
+          "#7cc0d1",
+          "#bfe0e8",
+          "#d9edf2",
+          "#e8f4f7",
+          "#eef7f9",
+          "#f3f9fb",
+          "#fafdfe"
+        ]
+      },
+      "patient": {
+        "role": "secondary",
+        "displayName": "Patient Green",
+        "canonical": "#166534",
+        "tonalRamp": [
+          "#052e16",
+          "#14532d",
+          "#166534",
+          "#15803d",
+          "#4caf6e",
+          "#8fd1a5",
+          "#b6e2c3",
+          "#effaf2"
+        ]
+      },
+      "patient-soft": {
+        "role": "secondary",
+        "displayName": "Patient Wash",
+        "canonical": "#effaf2",
+        "tonalRamp": [
+          "#166534",
+          "#4caf6e",
+          "#8fd1a5",
+          "#b6e2c3",
+          "#d3efdc",
+          "#e4f6ea",
+          "#effaf2",
+          "#f8fdf9"
+        ]
+      },
+      "patient-line": {
+        "role": "secondary",
+        "displayName": "Patient Hairline",
+        "canonical": "#b6e2c3",
+        "tonalRamp": [
+          "#14532d",
+          "#166534",
+          "#4caf6e",
+          "#8fd1a5",
+          "#b6e2c3",
+          "#d3efdc",
+          "#e4f6ea",
+          "#effaf2"
+        ]
+      },
+      "red": {
+        "role": "tertiary",
+        "displayName": "Blocking Red",
+        "canonical": "#b42318",
+        "tonalRamp": [
+          "#55160c",
+          "#7a1a10",
+          "#b42318",
+          "#d92d20",
+          "#f04438",
+          "#f6a39b",
+          "#f6c8c2",
+          "#fef3f2"
+        ]
+      },
+      "red-soft": {
+        "role": "tertiary",
+        "displayName": "Red Wash",
+        "canonical": "#fef3f2",
+        "tonalRamp": [
+          "#b42318",
+          "#f04438",
+          "#f6a39b",
+          "#f6c8c2",
+          "#fbe0dc",
+          "#fdeae7",
+          "#fef3f2",
+          "#fffbfa"
+        ]
+      },
+      "red-line": {
+        "role": "tertiary",
+        "displayName": "Red Hairline",
+        "canonical": "#f6c8c2",
+        "tonalRamp": [
+          "#7a1a10",
+          "#b42318",
+          "#f04438",
+          "#f6a39b",
+          "#f6c8c2",
+          "#fbe0dc",
+          "#fef3f2",
+          "#fffbfa"
+        ]
+      },
+      "amber": {
+        "role": "tertiary",
+        "displayName": "Warning Amber",
+        "canonical": "#93510b",
+        "tonalRamp": [
+          "#4e2a06",
+          "#6f3d08",
+          "#93510b",
+          "#b86e12",
+          "#e9b866",
+          "#f5d79e",
+          "#fbe9c6",
+          "#fffaeb"
+        ]
+      },
+      "amber-soft": {
+        "role": "tertiary",
+        "displayName": "Amber Wash",
+        "canonical": "#fffaeb",
+        "tonalRamp": [
+          "#93510b",
+          "#e9b866",
+          "#f5d79e",
+          "#fbe9c6",
+          "#fdf1d8",
+          "#fef6e2",
+          "#fffaeb",
+          "#fffdf7"
+        ]
+      },
+      "amber-line": {
+        "role": "tertiary",
+        "displayName": "Amber Hairline",
+        "canonical": "#f5d79e",
+        "tonalRamp": [
+          "#6f3d08",
+          "#93510b",
+          "#b86e12",
+          "#e9b866",
+          "#f5d79e",
+          "#fbe9c6",
+          "#fffaeb",
+          "#fffdf7"
+        ]
+      },
+      "rec": {
+        "role": "tertiary",
+        "displayName": "Recording Red",
+        "canonical": "#d92d20",
+        "tonalRamp": [
+          "#55160c",
+          "#912018",
+          "#b42318",
+          "#d92d20",
+          "#f04438",
+          "#f97066",
+          "#fda29b",
+          "#fef3f2"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Slate Ground",
+        "canonical": "#f6f8fa",
+        "tonalRamp": [
+          "#0f172a",
+          "#334155",
+          "#5b6577",
+          "#94a3b8",
+          "#cdd5df",
+          "#e3e8ee",
+          "#f6f8fa",
+          "#fbfcfd"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0f172a",
+          "#334155",
+          "#5b6577",
+          "#94a3b8",
+          "#cdd5df",
+          "#e3e8ee",
+          "#f9fafb",
+          "#ffffff"
+        ]
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "#f9fafb",
+        "tonalRamp": [
+          "#0f172a",
+          "#334155",
+          "#5b6577",
+          "#94a3b8",
+          "#cdd5df",
+          "#e3e8ee",
+          "#f6f8fa",
+          "#f9fafb"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#0f172a",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#5b6577",
+          "#94a3b8",
+          "#cdd5df",
+          "#f6f8fa"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Slate 700",
+        "canonical": "#334155",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#5b6577",
+          "#94a3b8",
+          "#cdd5df",
+          "#f6f8fa"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Slate Muted",
+        "canonical": "#5b6577",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#5b6577",
+          "#94a3b8",
+          "#cdd5df",
+          "#f6f8fa"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e3e8ee",
+        "tonalRamp": [
+          "#334155",
+          "#5b6577",
+          "#94a3b8",
+          "#b8c2cf",
+          "#cdd5df",
+          "#e3e8ee",
+          "#f6f8fa",
+          "#ffffff"
+        ]
+      },
+      "line-2": {
+        "role": "neutral",
+        "displayName": "Control Line",
+        "canonical": "#cdd5df",
+        "tonalRamp": [
+          "#334155",
+          "#5b6577",
+          "#94a3b8",
+          "#b8c2cf",
+          "#cdd5df",
+          "#e3e8ee",
+          "#f6f8fa",
+          "#ffffff"
+        ]
+      },
+      "tray": {
+        "role": "neutral",
+        "displayName": "Paper Tray",
+        "canonical": "#e9edf2",
+        "tonalRamp": [
+          "#0f172a",
+          "#334155",
+          "#5b6577",
+          "#94a3b8",
+          "#cdd5df",
+          "#e3e8ee",
+          "#e9edf2",
+          "#f6f8fa"
+        ]
+      }
     },
     "typographyMeta": {
-      "headline": { "displayName": "Headline", "purpose": "Page header patient name and home/login card titles (login steps to 24px)." },
-      "title": { "displayName": "Title", "purpose": "Card headers; empty-state titles at 17px." },
-      "transcript": { "displayName": "Transcript", "purpose": "Live transcript turns, sized to read across a desk." },
-      "body": { "displayName": "Body", "purpose": "Default text and input values, with Inter cv11/ss01." },
-      "control": { "displayName": "Control", "purpose": "Buttons, tabs, rail items, flag text." },
-      "label": { "displayName": "Label", "purpose": "Field labels, hints, stepper labels, banner text. Sentence case." },
-      "meta": { "displayName": "Meta", "purpose": "Badges, speaker pills, rail section label, table header, timestamps." },
-      "script-confirm": { "displayName": "Script Confirm", "purpose": "The patient's language confirmation line in Kannada/Telugu." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Landing hero headline only; 27px/1.1 on phones."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Landing section and close-band headlines only."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Landing hero subcopy, section ledes and close-band text, slate muted, max 60ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page header patient name and home/login card titles (login steps to 24px)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card headers; empty-state titles at 17px."
+      },
+      "transcript": {
+        "displayName": "Transcript",
+        "purpose": "Live transcript turns, sized to read across a desk."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default text and input values, with Inter cv11/ss01."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Buttons, tabs, rail items, flag text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, hints, stepper labels, banner text. Sentence case."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Badges, speaker pills, rail section label, table header, timestamps."
+      },
+      "script-confirm": {
+        "displayName": "Script Confirm",
+        "purpose": "The patient's language confirmation line in Kannada/Telugu."
+      }
     },
     "shadows": [
-      { "name": "shadow-1", "value": "0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.06)", "purpose": "Every card at rest." },
-      { "name": "shadow-2", "value": "0 2px 4px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.08)", "purpose": "Floating or must-press objects: Record button, sticky save bar, login/home card, toast, slide-over rail, preview sheet." },
-      { "name": "button-hairline", "value": "0 1px 1px rgba(15, 23, 42, 0.04)", "purpose": "Secondary buttons." },
-      { "name": "focus-ring-input", "value": "0 0 0 3px rgba(14, 116, 144, 0.28)", "purpose": "Input/select/textarea focus, with teal border." },
-      { "name": "step-halo", "value": "0 0 0 4px #e8f4f7", "purpose": "Current stepper dot." }
+      {
+        "name": "shadow-1",
+        "value": "0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.06)",
+        "purpose": "Every card at rest."
+      },
+      {
+        "name": "shadow-2",
+        "value": "0 2px 4px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.08)",
+        "purpose": "Floating or must-press objects: Record button, sticky save bar, login/home card, toast, slide-over rail, preview sheet."
+      },
+      {
+        "name": "paper",
+        "value": "0 1px 2px rgba(15, 23, 42, 0.08), 0 10px 28px rgba(15, 23, 42, 0.12)",
+        "purpose": "A4 sheets on the landing desk tray only."
+      },
+      {
+        "name": "button-hairline",
+        "value": "0 1px 1px rgba(15, 23, 42, 0.04)",
+        "purpose": "Secondary buttons."
+      },
+      {
+        "name": "focus-ring-input",
+        "value": "0 0 0 3px rgba(14, 116, 144, 0.28)",
+        "purpose": "Input/select/textarea focus, with teal border."
+      },
+      {
+        "name": "step-halo",
+        "value": "0 0 0 4px #e8f4f7",
+        "purpose": "Current stepper dot."
+      },
+      {
+        "name": "nav-glass",
+        "value": "background rgba(255,255,255,0.92); backdrop-filter: saturate(1.4) blur(8px)",
+        "purpose": "Landing sticky nav; no shadow, hairline below."
+      },
+      {
+        "name": "seg-tab-lift",
+        "value": "var(--shadow-1)",
+        "purpose": "Selected login segmented tab on its mist track."
+      }
     ],
     "motion": [
-      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Default ease-out for landings, slide-over rail, scrim, pulse." },
-      { "name": "land", "value": "0.45s ease, translateY(6px) + fade", "purpose": "New transcript turns arriving; toast uses 0.3s." },
-      { "name": "control-transition", "value": "0.15s background, border-color, box-shadow", "purpose": "Buttons and inputs hover/focus." },
-      { "name": "rail-slide", "value": "transform 0.28s ease", "purpose": "Slide-over rail at ≤860px." },
-      { "name": "record-press", "value": "scale(0.985), 0.2s ease", "purpose": "Record button active state." },
-      { "name": "reduced-motion", "value": "all animation/transition durations 0.01ms", "purpose": "prefers-reduced-motion: reduce." }
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default ease-out for landings, slide-over rail, scrim, pulse."
+      },
+      {
+        "name": "land",
+        "value": "0.45s ease, translateY(6px) + fade",
+        "purpose": "New transcript turns arriving; toast uses 0.3s."
+      },
+      {
+        "name": "control-transition",
+        "value": "0.15s background, border-color, box-shadow",
+        "purpose": "Buttons and inputs hover/focus."
+      },
+      {
+        "name": "rail-slide",
+        "value": "transform 0.28s ease",
+        "purpose": "Slide-over rail at ≤860px."
+      },
+      {
+        "name": "record-press",
+        "value": "scale(0.985), 0.2s ease",
+        "purpose": "Record button active state."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all animation/transition durations 0.01ms",
+        "purpose": "prefers-reduced-motion: reduce."
+      },
+      {
+        "name": "write-in",
+        "value": "opacity 0.12 -> 1 over 0.4s; clip-path inset(0 100% 0 0) -> inset(0) over 0.7s, ease",
+        "purpose": "Landing sheet lines writing in; the current line carries a teal wash (background 0.6s)."
+      },
+      {
+        "name": "replay",
+        "value": "1.25s per step, 1.5s on check, 4.2s hold on approved, loop",
+        "purpose": "Landing desk replay; pause and replay buttons; reduced motion shows the finished state."
+      }
     ],
     "breakpoints": [
-      { "name": "stack", "value": "1180px", "purpose": "Two columns merge into one stack: Record, transcript, language, intake; review stacks; sticky panels release." },
-      { "name": "compact", "value": "860px", "purpose": "Rail becomes slide-over behind a top bar; stepper becomes n/5 pill; medicine fields get visible labels; 16px page padding." }
+      {
+        "name": "stack",
+        "value": "1180px",
+        "purpose": "App: two columns merge into one stack; review stacks; sticky panels release. Landing: hero text stacks, desk keeps both sheets side by side at reduced type, split and facts collapse."
+      },
+      {
+        "name": "compact",
+        "value": "860px",
+        "purpose": "App: rail becomes slide-over; stepper becomes n/5 pill; medicine fields get labels; 16px padding. Landing: 16px gutters, short 'Guest doctor' nav button, full-width hero CTA, desk stacks with a swiping sheet tray, Approve-panel screenshot crop."
+      }
     ]
   },
   "components": [
@@ -75,6 +539,14 @@
       "description": "Default white button for non-primary actions: Run demo consult, Add medicine, Open.",
       "html": "<button class=\"ds-btn-secondary\">Run demo consult</button>",
       "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line-2, #cdd5df); background: var(--surface, #fff); color: var(--ink, #0f172a); font: 500 14px/1.5 Inter, system-ui, sans-serif; box-shadow: 0 1px 1px rgba(15,23,42,0.04); cursor: pointer; transition: background 0.15s, border-color 0.15s; } .ds-btn-secondary:hover { background: var(--surface-2, #f9fafb); border-color: #b8c2cf; } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent, #0e7490); outline-offset: 2px; }"
+    },
+    {
+      "name": "Segmented Tabs",
+      "kind": "nav",
+      "refersTo": "seg-tabs",
+      "description": "Login Sign in / Create account switch, with the 'or' divider before the guest option.",
+      "html": "<div class=\"ds-seg\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Sign in</button><button role=\"tab\" aria-selected=\"false\">Create account</button></div><div class=\"ds-or\"><span>or</span></div>",
+      "css": ".ds-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: var(--surface-2, #f9fafb); border: 1px solid var(--line, #e3e8ee); border-radius: 10px; width: 360px; font-family: Inter, system-ui, sans-serif; } .ds-seg button { height: 34px; border: 0; border-radius: 7px; background: none; font: 500 14px Inter, system-ui, sans-serif; color: var(--ink-3, #5b6577); cursor: pointer; } .ds-seg button:hover { color: var(--ink, #0f172a); } .ds-seg button[aria-selected=\"true\"] { background: #fff; color: var(--ink, #0f172a); font-weight: 600; box-shadow: 0 1px 2px rgba(15,23,42,0.05), 0 1px 3px rgba(15,23,42,0.06); } .ds-seg button:focus-visible { outline: 2px solid #0e7490; outline-offset: 2px; } .ds-or { display: flex; align-items: center; gap: 12px; width: 360px; margin-top: 16px; color: #5b6577; font: 400 13px Inter, system-ui, sans-serif; } .ds-or::before, .ds-or::after { content: \"\"; flex: 1; height: 1px; background: #e3e8ee; }"
     },
     {
       "name": "Record Button",
@@ -138,26 +610,83 @@
       "description": "The patient's one touch: green card, 56px checkbox, confirmation in script.",
       "html": "<div class=\"ds-lang\"><label class=\"ds-lang-confirm\"><input type=\"checkbox\" checked><span><span class=\"ds-yes\" lang=\"kn\">ಹೌದು, ಕನ್ನಡ</span><small>Kannada confirmed by the patient</small></span></label></div>",
       "css": ".ds-lang { border: 2px solid #166534; background: #effaf2; border-radius: 12px; padding: 16px; } .ds-lang-confirm { display: flex; align-items: center; gap: 16px; cursor: pointer; } .ds-lang-confirm input { appearance: none; width: 56px; height: 56px; border-radius: 12px; border: 2.5px solid #166534; background: #fff; display: grid; place-items: center; margin: 0; cursor: pointer; flex: none; } .ds-lang-confirm input:checked { background: #166534; } .ds-lang-confirm input:checked::after { content: \"\"; width: 22px; height: 12px; border-left: 4px solid #fff; border-bottom: 4px solid #fff; transform: translateY(-3px) rotate(-45deg); } .ds-lang-confirm input:focus-visible { outline: 2px solid #0e7490; outline-offset: 2px; } .ds-yes { display: block; font: 600 26px/1.25 'Noto Sans Kannada', 'Noto Sans Telugu', Inter, sans-serif; color: #166534; } .ds-lang-confirm small { display: block; font: 500 13px Inter, system-ui, sans-serif; color: #334155; }"
+    },
+    {
+      "name": "Landing Nav",
+      "kind": "nav",
+      "description": "Sticky translucent landing bar: brand, section links, Log in and the guest CTA.",
+      "html": "<nav class=\"ds-lnav\"><a class=\"ds-lbrand\" href=\"#\"><span class=\"ds-lmark\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"2\" width=\"6\" height=\"12\" rx=\"3\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><path d=\"M12 19v3\"/></svg></span>Stayfree XL</a><div class=\"ds-llinks\"><a href=\"#\">How it works</a><a href=\"#\">Safety</a><a href=\"#\">Review</a></div><span style=\"flex:1\"></span><button class=\"ds-lbtn\">Log in</button><button class=\"ds-lbtn ds-lprimary\">Continue as guest doctor</button></nav>",
+      "css": ".ds-lnav { height: 64px; display: flex; align-items: center; gap: 12px; padding: 0 24px; background: rgba(255,255,255,0.92); backdrop-filter: saturate(1.4) blur(8px); border-bottom: 1px solid #e3e8ee; font-family: Inter, system-ui, sans-serif; } .ds-lbrand { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 16px; letter-spacing: -0.01em; color: #0f172a; text-decoration: none; } .ds-lmark { width: 28px; height: 28px; border-radius: 8px; background: #0e7490; color: #fff; display: grid; place-items: center; } .ds-llinks { display: flex; gap: 4px; margin-left: 20px; } .ds-llinks a { color: #334155; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 10px; border-radius: 8px; } .ds-llinks a:hover { background: #f9fafb; color: #0f172a; } .ds-llinks a:focus-visible, .ds-lbtn:focus-visible { outline: 2px solid #0e7490; outline-offset: 2px; } .ds-lbtn { height: 36px; padding: 0 14px; border-radius: 8px; border: 1px solid #cdd5df; background: #fff; color: #0f172a; font: 500 14px Inter, system-ui, sans-serif; cursor: pointer; } .ds-lbtn:hover { background: #f9fafb; border-color: #b8c2cf; } .ds-lprimary { background: #0e7490; border-color: #0e7490; color: #fff; } .ds-lprimary:hover { background: #0b6079; border-color: #0b6079; }"
+    },
+    {
+      "name": "Desk Replay Sheets",
+      "kind": "custom",
+      "refersTo": "paper-sheet",
+      "description": "Landing signature: A4 sheets on the #E9EDF2 tray; lines write in with a clip-path sweep, current line in teal wash; patient copy uses dose slots, SOS chip and an amber DRAFT status.",
+      "html": "<div class=\"ds-tray\"><article class=\"ds-paper\"><div class=\"ds-phead\"><div><b>Token 42 · Ramesh Kumar</b><span>Patient copy</span></div><span class=\"ds-ltag\" lang=\"kn\">ಕನ್ನಡ</span></div><div class=\"ds-med\"><b>Metformin 500</b><span class=\"ds-slots\"><i class=\"on\">1</i><i>0</i><i>0</i><i class=\"on\">1</i></span><span class=\"ds-sub\" lang=\"kn\">ಊಟದ ನಂತರ · 30 ದಿನಗಳ ಕಾಲ</span></div><div class=\"ds-med ds-now\"><b>Dolo 650</b><span class=\"ds-sos\">SOS ≤3</span></div><div class=\"ds-draft\">DRAFT: phrases await a native speaker's check</div></article></div>",
+      "css": ".ds-tray { background: #e9edf2; padding: 22px 26px; border-radius: 16px; font-family: Inter, system-ui, sans-serif; } .ds-paper { width: 340px; background: #fff; border-radius: 3px; box-shadow: 0 1px 2px rgba(15,23,42,0.08), 0 10px 28px rgba(15,23,42,0.12); padding: 20px; color: #111; font-size: 12px; line-height: 1.45; display: flex; flex-direction: column; } .ds-phead { display: flex; justify-content: space-between; gap: 10px; padding-bottom: 10px; border-bottom: 1.5px solid #166534; margin-bottom: 4px; } .ds-phead b { display: block; font-size: 13.5px; } .ds-phead span { display: block; color: #475467; font-size: 11px; } .ds-ltag { font: 600 12px 'Noto Sans Kannada', Inter, sans-serif; color: #166534 !important; background: #effaf2; border: 1px solid #b6e2c3; border-radius: 999px; padding: 1px 9px; align-self: flex-start; } .ds-med { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: center; padding: 9px 6px; margin: 0 -6px; border-bottom: 1px solid #e4e7ec; border-radius: 4px; } .ds-med b { font-size: 15px; font-weight: 650; } .ds-now { background: #e8f4f7; animation: ds-write 0.7s cubic-bezier(0.16,1,0.3,1) both; } @keyframes ds-write { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } } .ds-slots { display: flex; gap: 4px; } .ds-slots i { width: 28px; height: 36px; border-radius: 6px; border: 1.5px solid #d0d5dd; display: grid; place-items: center; color: #98a2b3; font: 700 12px Inter, sans-serif; font-variant-numeric: tabular-nums; } .ds-slots i.on { background: #111; border-color: #111; color: #fff; } .ds-sos { font-size: 13px; font-weight: 800; border: 1.5px solid #111; border-radius: 6px; padding: 3px 8px; } .ds-sub { grid-column: 1 / -1; font: 13px 'Noto Sans Kannada', Inter, sans-serif; color: #344054; } .ds-draft { margin-top: 12px; align-self: flex-start; padding: 4px 9px; border: 1px dashed #e9b866; background: #fffaeb; color: #93510b; border-radius: 6px; font-weight: 600; font-size: 11px; } @media (prefers-reduced-motion: reduce) { .ds-now { animation: none; } }"
+    },
+    {
+      "name": "Landing Steps",
+      "kind": "custom",
+      "refersTo": "step-dot",
+      "description": "Three numbered steps on a control-line connector with solid teal dots.",
+      "html": "<ol class=\"ds-lsteps\"><li><span class=\"ds-ldot\">1</span><h3>Record the consult</h3><p>Tick consent and press Record once.</p></li><li><span class=\"ds-ldot\">2</span><h3>Say “Saathi, prescription”</h3><p>Dictate: <q>Metformin 500 BD after food.</q></p></li><li><span class=\"ds-ldot\">3</span><h3>Review, approve, print</h3><p>A red issue blocks approval.</p></li></ol>",
+      "css": ".ds-lsteps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; position: relative; font-family: Inter, system-ui, sans-serif; background: #f6f8fa; } .ds-lsteps::before { content: \"\"; position: absolute; top: 17px; left: 36px; right: calc(33.3% - 4px); height: 2px; background: #cdd5df; } .ds-lsteps li { position: relative; display: grid; gap: 10px; align-content: start; } .ds-ldot { width: 36px; height: 36px; border-radius: 50%; background: #0e7490; color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 15px; font-variant-numeric: tabular-nums; box-shadow: 0 0 0 6px #f6f8fa; } .ds-lsteps h3 { margin: 8px 0 0; font-size: 19px; font-weight: 650; letter-spacing: -0.01em; color: #0f172a; } .ds-lsteps p { margin: 0; color: #334155; line-height: 1.6; } .ds-lsteps q { color: #0b5368; font-weight: 500; }"
     }
   ],
   "narrative": {
     "northStar": "The Quiet Consult Desk",
-    "overview": "Stayfree XL is the category standard played straight: a calm clinical workspace at Stripe Dashboard craft, built for a high-volume government OPD where a doctor and patient share one laptop across a desk. White cards sit on a cool slate ground, separated by 1px hairlines and the faintest shadows. One deep teal carries every primary action and every \"you are here\" signal. Nothing is decorative, nothing is metaphorical, and there are no KPI tiles. The live consult is the centre of gravity, and state is never ambiguous.\n\nColour is semantic before it is aesthetic. Teal belongs to the doctor and the app (actions, selection, current step, doctor turns). Green belongs to the patient and their language. Red and amber appear only for flags, blocking states and the live recording. If you can see a colour, it means something.\n\nDensity is moderate and glanceable: 36-38px controls, a 17px transcript line that reads at arm's length, Kannada and Telugu script given its own self-hosted Noto faces and line height. Light theme only, because OPD rooms are bright.",
+    "overview": "Stayfree XL is the category standard played straight: a calm clinical workspace at Stripe Dashboard craft, built for a high-volume government OPD where a doctor and patient share one laptop across a desk. White cards sit on a cool slate ground, separated by 1px hairlines and the faintest shadows. One deep teal carries every primary action and every \"you are here\" signal. Nothing is decorative, nothing is metaphorical, and there are no KPI tiles. The live consult is the centre of gravity, and state is never ambiguous.\n\nColour is semantic before it is aesthetic. Teal belongs to the doctor and the app (actions, selection, current step, doctor turns). Green belongs to the patient and their language. Red and amber appear only for flags, blocking states and the live recording. If you can see a colour, it means something.\n\nDensity is moderate and glanceable: 36-38px controls, a 17px transcript line that reads at arm's length, Kannada and Telugu script given its own self-hosted Noto faces and line height. Light theme only, because OPD rooms are bright.\n\nThe signed-out landing page is the same world at Persuade scale, not a second brand. It keeps the slate ground, hairlines, single teal and the patient's green, and changes only three things: headlines grow to a fluid display size, gutters widen to 48px, and the proof is the product itself, a looping replay of the demo consult (the desk) where transcript turns land on the left and the doctor and Kannada patient copies write themselves onto A4 paper on the right.",
     "keyCharacteristics": [
       "Light, flat-ish surfaces: white cards (12px radius) on slate #F6F8FA, 1px hairlines, quiet two-layer shadows.",
       "A single teal accent; green reserved for the patient; red/amber reserved for flags and recording.",
       "Inter for UI, Noto Sans Kannada/Telugu for script, tabular numerals everywhere numbers align.",
       "Sentence-case labels; no uppercase eyebrows, no decoration.",
-      "One unmistakable primary action per view (Record, Approve, Print)."
+      "One unmistakable primary action per view (Record, Approve, Print; Continue as guest doctor on the landing page).",
+      "Landing page only: fluid display headlines (up to 54px) and A4 paper sheets with their own shadow on a #E9EDF2 tray."
     ],
     "rules": [
-      { "name": "The One Teal Rule", "body": "Teal marks action and position only: the primary button, the current selection, the current step, focus. It is never used as decoration or as a section colour.", "section": "colors" },
-      { "name": "The Green Belongs to the Patient Rule", "body": "Green appears only where the patient or their language is the subject (patient turns, language confirm, approved state). Never use green for a generic success toast or a doctor-side control.", "section": "colors" },
-      { "name": "The Flags-Only Rule", "body": "Red and amber are reserved for flags, blocking states, warnings that need acknowledgement, and live recording. A neutral message never borrows them for emphasis.", "section": "colors" },
-      { "name": "The Sentence-Case Rule", "body": "Every label, header and section name is sentence case at 12-13px/600 or 500. No uppercase tracking, no eyebrows above headings.", "section": "typography" },
-      { "name": "The Tabular Numbers Rule", "body": "Tokens, counts, versions, times and step indicators use tabular numerals so columns and counters never jitter.", "section": "typography" },
-      { "name": "The Script Gets Its Own Face Rule", "body": "Any Kannada or Telugu text (transcript, language segments, \"prints as\" previews) is set in the script stack with lang attributes; never let it fall to a system fallback.", "section": "typography" },
-      { "name": "The Quiet Lift Rule", "body": "Cards rest on shadow-1. Shadow-2 is reserved for the one thing that floats or must be pressed (Record, save bar, overlays). Never stack a heavier shadow to create emphasis.", "section": "elevation" }
+      {
+        "name": "The One Teal Rule",
+        "body": "Teal marks action and position only: the primary button, the current selection, the current step, focus. It is never used as decoration or as a section colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Green Belongs to the Patient Rule",
+        "body": "Green appears only where the patient or their language is the subject (patient turns, language confirm, approved state). Never use green for a generic success toast or a doctor-side control.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flags-Only Rule",
+        "body": "Red and amber are reserved for flags, blocking states, warnings that need acknowledgement, and live recording. A neutral message never borrows them for emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sentence-Case Rule",
+        "body": "Every label, header and section name is sentence case at 12-13px/600 or 500. No uppercase tracking, no eyebrows above headings. Landing headlines open their section directly, with no label above them.",
+        "section": "typography"
+      },
+      {
+        "name": "The Persuade Scale Stays Outside Rule",
+        "body": "Display and Section sizes belong to the signed-out landing page. App screens keep the 12-26px band; a bigger heading is never a way to add emphasis inside the workspace.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Numbers Rule",
+        "body": "Tokens, counts, versions, times and step indicators use tabular numerals so columns and counters never jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Script Gets Its Own Face Rule",
+        "body": "Any Kannada or Telugu text (transcript, language segments, \"prints as\" previews) is set in the script stack with lang attributes; never let it fall to a system fallback.",
+        "section": "typography"
+      },
+      {
+        "name": "The Quiet Lift Rule",
+        "body": "Cards rest on shadow-1. Shadow-2 is reserved for the one thing that floats or must be pressed (Record, save bar, overlays). On the landing page shadow-2 also carries the desk and the screenshot frames. Never stack a heavier shadow to create emphasis; the paper shadow is for paper.",
+        "section": "elevation"
+      }
     ],
     "dos": [
       "Do keep exactly one teal primary action visible per region (Record on consult, Approve/Print on review).",
@@ -167,7 +696,9 @@
       "Do set Kannada and Telugu in the self-hosted Noto script stack and give the transcript 17px.",
       "Do use tabular numerals for tokens, counts, versions and times.",
       "Do give every field a visible label once the medicine table loses its header at ≤860px.",
-      "Do respect reduced motion: all animations and transitions collapse to near zero."
+      "Do respect reduced motion: all animations and transitions collapse to near zero; the landing replay shows its finished state.",
+      "Do keep landing proof real: the replay runs on the demo consult's own data and screenshots are captures of the shipped app.",
+      "Do keep the #E9EDF2 tray for paper only (sheets, the review preview, the framed patient copy); live desk sheets take the paper shadow, framed captures and the review preview take shadow-2."
     ],
     "donts": [
       "Don't add decoration, illustration, metaphor or dashboard KPI tiles; the thesis refuses them.",
@@ -175,6 +706,7 @@
       "Don't use teal, green, red or amber as section colours or for emphasis without meaning.",
       "Don't introduce a dark theme or tinted card surfaces; the product runs in bright OPD rooms.",
       "Don't raise card shadows above shadow-1 for emphasis; shadow-2 is for floating and pressable objects only.",
+      "Don't use Display or Section sizes inside the app; the 12-26px band holds there.",
       "Don't replace Inter with a display face for headings; hierarchy comes from weight (600-650) and size. (Inter is a deliberate user choice; the overused-font detector rule is suppressed for it.)"
     ]
   }

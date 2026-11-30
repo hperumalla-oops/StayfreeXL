@@ -117,7 +117,7 @@
 .l-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 64px; align-items: start; }
 .l-points { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 22px; }
 .l-points li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 14px; }
-.l-points svg { color: var(--accent); margin-top: 2px; }
+.l-points svg { color: var(--ink-2); margin-top: 2px; }
 .l-points b { font-size: 16px; font-weight: 650; }
 .l-points p { color: var(--ink-2); line-height: 1.6; margin-top: 2px; max-width: 52ch; }
 
