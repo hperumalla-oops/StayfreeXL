@@ -63,6 +63,9 @@ class Settings(BaseSettings):
     CRON_SECRET: str = ""
     LOCAL_STORAGE_DIR: str = ""
     SPEAKER_MODEL_PATH: str = "models/speaker.onnx"
+    # Where to fetch the model when the file is not bundled (Vercel: the function would exceed its size limit).
+    SPEAKER_MODEL_URL: str = "https://raw.githubusercontent.com/hperumalla-oops/StayfreeXL/main/models/speaker.onnx"
+    SPEAKER_MODEL_SHA256: str = "5ef208a9da1453335308a6b6f4e6dfbd7e183a38b604de0a57664f45d257fe94"
     SPEAKER_DOCTOR_THRESHOLD: float = 0.55
     SPEAKER_PATIENT_THRESHOLD: float = 0.35
     AUDIO_RETENTION_DAYS: int = 30

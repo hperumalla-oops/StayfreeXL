@@ -85,6 +85,7 @@ Placeholder values such as `<openai-key>` and `change-me` are treated as unset.
 | `PROVIDER_MODE` | `auto` (default) or `fake` (forces every fake provider, used in tests) |
 | `DEPLOY_TARGET` | `docker` or `vercel`. On `vercel`: NullPool, no startup migrations, no job loop |
 | `RUN_MIGRATIONS_ON_STARTUP`, `RUN_JOB_LOOP` | Default true in Docker, false on Vercel |
+| `SPEAKER_MODEL_URL`, `SPEAKER_MODEL_SHA256` | Where the speaker model is downloaded from (once, into the temp folder) when `models/speaker.onnx` is not bundled, as on Vercel. The download must match the SHA-256 |
 | `SPEAKER_DOCTOR_THRESHOLD`, `SPEAKER_PATIENT_THRESHOLD` | Cosine thresholds for speaker labels |
 | `AUDIO_RETENTION_DAYS` | Raw audio segments are deleted after this many days (default 30) |
 | `ADMIN_EMAILS` | Comma-separated admins (the demo doctor is admin in demo mode) |

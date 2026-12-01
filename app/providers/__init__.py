@@ -93,10 +93,11 @@ def build_providers(settings: Settings, catalog_loader) -> Providers:
 
     # ---- Speaker verification (no key: real when the ONNX model file exists)
     model_file = settings.speaker_model_file
-    if not fake and model_file.exists():
+    if not fake and (model_file.exists() or settings.SPEAKER_MODEL_URL):
         from app.providers.speaker import OnnxSpeakerVerifier
 
-        speaker: SpeakerVerifier = OnnxSpeakerVerifier(model_file)
+        speaker: SpeakerVerifier = OnnxSpeakerVerifier(model_file, settings.SPEAKER_MODEL_URL,
+                                                       settings.SPEAKER_MODEL_SHA256)
     else:
         speaker = FakeSpeaker()
         if not fake:

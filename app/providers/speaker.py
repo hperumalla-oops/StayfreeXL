@@ -1,7 +1,9 @@
 """ONNX speaker verification (WeSpeaker ResNet34, CPU onnxruntime, numpy fbank). No PyTorch."""
 from __future__ import annotations
 
+import hashlib
 import io
+import tempfile
 import threading
 import wave
 from pathlib import Path
@@ -92,11 +94,32 @@ class OnnxSpeakerVerifier(SpeakerVerifier):
     name = "onnx"
     real = True
 
-    def __init__(self, model_path: Path):
+    def __init__(self, model_path: Path, url: str = "", sha256: str = ""):
         self.model_path = model_path
         self.model_name = model_path.name
+        self.url, self.sha256 = url, sha256.lower()
         self._session = None
         self._lock = threading.Lock()
+
+    def _local_model(self) -> Path:
+        """The bundled file, or a copy downloaded once into /tmp and checked against its SHA-256."""
+        if self.model_path.exists():
+            return self.model_path
+        if not self.url:
+            raise FileNotFoundError(f"Speaker model not found at {self.model_path} and SPEAKER_MODEL_URL is empty")
+        cached = Path(tempfile.gettempdir()) / "stayfree-models" / self.model_path.name
+        if not cached.exists():
+            import httpx
+
+            data = httpx.get(self.url, timeout=60, follow_redirects=True).raise_for_status().content
+            digest = hashlib.sha256(data).hexdigest()
+            if self.sha256 and digest != self.sha256:
+                raise ValueError(f"Speaker model download failed its checksum (got {digest[:12]}...)")
+            cached.parent.mkdir(parents=True, exist_ok=True)
+            part = cached.with_suffix(".part")
+            part.write_bytes(data)
+            part.replace(cached)
+        return cached
 
     @property
     def loaded(self) -> bool:
@@ -110,7 +133,7 @@ class OnnxSpeakerVerifier(SpeakerVerifier):
 
                     opts = ort.SessionOptions()
                     opts.intra_op_num_threads = 2
-                    self._session = ort.InferenceSession(str(self.model_path), opts, providers=["CPUExecutionProvider"])
+                    self._session = ort.InferenceSession(str(self._local_model()), opts, providers=["CPUExecutionProvider"])
         return self._session
 
     def embed_samples(self, x: np.ndarray) -> list[float] | None:

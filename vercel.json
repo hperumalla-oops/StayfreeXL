@@ -6,7 +6,7 @@
     "api/index.py": {
       "maxDuration": 60,
       "memory": 2048,
-      "excludeFiles": "{web/**,frontend/**,services/**,scripts/**,**/tests/**,**/*.pyi,**/__pycache__/**,**/numpy/f2py/**,**/numpy/_core/include/**,**/onnxruntime/{tools,transformers,quantization}/**,**/sympy/**,**/mpmath/**}"
+      "excludeFiles": "{web/**,models/**,frontend/**,services/**,scripts/**,**/tests/**,**/*.pyi,**/__pycache__/**,**/numpy/f2py/**,**/numpy/_core/include/**,**/onnxruntime/{tools,transformers,quantization}/**,**/sympy/**,**/mpmath/**}"
     }
   },
   "rewrites": [
