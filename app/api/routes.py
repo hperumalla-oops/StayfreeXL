@@ -99,11 +99,17 @@ def ser_doctor(d) -> dict:
             "hospital": d.hospital, "department": d.department, "is_admin": d.is_admin}
 
 
+import logging, traceback
 @router.get("/me")
 async def me(ctx: Ctx = Depends(get_ctx)):
-    out = ser_doctor(ctx.doctor)
-    await ctx.session.commit()
-    return out
+    try:
+        out = ser_doctor(ctx.doctor)
+        await ctx.session.commit()
+        return out
+
+    except Exception:
+        logging.error(traceback.format_exc())
+        raise
 
 
 class MeIn(BaseModel):
