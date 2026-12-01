@@ -38,6 +38,19 @@ async def healthz():
     return {"ok": True}
 
 
+import traceback
+from fastapi import Request
+from fastapi.responses import PlainTextResponse
+
+@router.exception_handler(Exception)
+async def debug_handler(request: Request, exc: Exception):
+    tb = traceback.format_exc()
+    print(tb, flush=True)
+    return PlainTextResponse(tb, status_code=500)
+
+
+
+
 @router.get("/readyz")
 async def readyz(session: AsyncSession = Depends(get_session)):
     try:
